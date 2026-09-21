@@ -1,0 +1,53 @@
+{
+  "brand": {
+    "nameEn": "Izdihar Wedding Hall",
+    "nameAr": "قاعة الازدهار للأفراح والمناسبات",
+    "shortEn": "Izdihar",
+    "shortAr": "الازدهار",
+    "sourceVenueNameEn": "Holiday Inn Riyadh - Izdihar",
+    "sourceVenueNameAr": "هوليداي إن الرياض - الازدهار"
+  },
+  "location": {
+    "city": "Riyadh",
+    "cityAr": "الرياض",
+    "country": "Saudi Arabia",
+    "countryAr": "المملكة العربية السعودية",
+    "mapUrl": "https://maps.app.goo.gl/NJVoYVAhLkmRtPAz9"
+  },
+  "contact": {
+    "phone": "+966562291852",
+    "whatsapp": "+966562291852",
+    "whatsappUrl": "https://wa.me/966562291852",
+    "email": "holidayinnriyadh@gmail.com"
+  },
+  "pricing": {
+    "startingPriceSAR": 350,
+    "priceUnit": "per guest",
+    "priceUnitAr": "للضيف",
+    "bookingDepositPercent": 25
+  },
+  "capacity": {
+    "womenHall": 350
+  },
+  "features": {
+    "bridalSuite": true,
+    "externalCatering": true,
+    "inHouseCatering": true,
+    "halalCertified": true,
+    "prayerRoom": true,
+    "valetParking": true,
+    "privateParking": true,
+    "airportShuttle": true,
+    "concierge": true,
+    "fitnessCenter": true,
+    "restaurant": true,
+    "roomAccommodation": true
+  },
+  "reviews": {
+    "count": 0
+  },
+  "source": {
+    "url": "https://zafafworld.net/en/listings/holiday-inn-riyadh-izdihar",
+    "platform": "ZafafWorld"
+  }
+}

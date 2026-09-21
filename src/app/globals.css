@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-arabic: "Noto Kufi Arabic", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #111111;
+  color: #f8f4ec;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.gold-line {
+  position: relative;
+}
+.gold-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 1px;
+  width: 0;
+  background: #c9a45c;
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gold-line:hover::after {
+  width: 100%;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+::selection {
+  background: #c9a45c;
+  color: #111111;
+}
