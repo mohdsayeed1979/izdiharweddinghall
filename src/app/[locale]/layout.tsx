@@ -101,7 +101,7 @@ export default function LocaleLayout({
       <body
         className={`${cormorant.variable} ${inter.variable} ${notoKufi.variable} ${
           isAr ? "font-arabic" : "font-sans"
-        } bg-charcoal text-ivory antialiased`}
+        } bg-ivory text-charcoal antialiased`}
       >
         <script
           type="application/ld+json"

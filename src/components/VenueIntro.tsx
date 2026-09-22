@@ -7,7 +7,7 @@ import SectionHeading from "./SectionHeading";
 
 export default function VenueIntro({ dict }: { dict: Dictionary }) {
   return (
-    <section className="bg-warm-black py-24 lg:py-32">
+    <section className="bg-ivory py-24 lg:py-32">
       <div className="mx-auto grid max-w-content gap-14 px-5 lg:grid-cols-2 lg:items-center lg:px-10">
         <div>
           <SectionHeading kicker={dict.experience.kicker} title={dict.experience.title} body={dict.experience.body} />
@@ -19,7 +19,7 @@ export default function VenueIntro({ dict }: { dict: Dictionary }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.06 }}
-                className="border-t border-ivory/15 pt-3 text-sm text-ivory/80"
+                className="border-t border-border pt-3 text-sm text-warm-grey"
               >
                 {point}
               </motion.li>

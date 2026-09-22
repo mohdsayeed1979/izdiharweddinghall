@@ -3,7 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export default function LanguageSwitcher({ locale }: { locale: string }) {
+export default function LanguageSwitcher({
+  locale,
+  theme = "light",
+}: {
+  locale: string;
+  theme?: "light" | "dark";
+}) {
   const pathname = usePathname() || "/";
   const segments = pathname.split("/");
   segments[1] = locale === "en" ? "ar" : "en";
@@ -12,7 +18,9 @@ export default function LanguageSwitcher({ locale }: { locale: string }) {
   return (
     <Link
       href={target}
-      className="text-sm tracking-widest text-ivory/80 hover:text-champagne transition-colors gold-line"
+      className={`gold-line text-sm tracking-widest transition-colors hover:text-champagne ${
+        theme === "dark" ? "text-white/80" : "text-charcoal/80"
+      }`}
     >
       {locale === "en" ? "العربية" : "EN"}
     </Link>

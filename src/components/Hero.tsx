@@ -16,8 +16,8 @@ export default function Hero({ dict, locale }: { dict: Dictionary; locale: strin
         sizes="100vw"
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/50 to-charcoal/20" />
-      <div className="absolute inset-0 bg-gradient-to-b from-charcoal/60 via-transparent to-transparent" />
+      {/* Subtle warm scrim — only enough for text legibility, venue stays bright and visible */}
+      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-charcoal/15 to-transparent" />
 
       <div className="relative z-10 mx-auto w-full max-w-content px-5 pb-20 pt-40 lg:px-10 lg:pb-28">
         <motion.p

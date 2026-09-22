@@ -28,11 +28,11 @@ export default function HomePage({ params }: { params: { locale: string } }) {
         <WeddingJourney dict={dict} />
         <Gallery dict={dict} locale={locale} />
 
-        <section id="plan" className="bg-warm-black py-24 lg:py-32">
+        <section id="plan" className="bg-champagne-ivory py-24 lg:py-32">
           <div className="mx-auto max-w-content px-5 lg:px-10">
             <div className="mb-14 text-center">
-              <p className="mb-3 text-xs tracking-widest2 text-champagne">{dict.planner.kicker}</p>
-              <h2 className="font-display text-4xl text-warm-white sm:text-5xl">{dict.planner.title}</h2>
+              <p className="mb-3 text-xs font-semibold tracking-widest2 text-champagne">{dict.planner.kicker}</p>
+              <h2 className="font-display text-4xl text-charcoal sm:text-5xl">{dict.planner.title}</h2>
             </div>
             <WeddingPlanner dict={dict} locale={locale} />
           </div>

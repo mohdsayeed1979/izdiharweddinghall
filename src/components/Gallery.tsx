@@ -24,14 +24,14 @@ export default function Gallery({ dict, locale }: { dict: Dictionary; locale: st
   const isAr = locale === "ar";
 
   return (
-    <section id="gallery" className="bg-warm-black py-24 lg:py-32">
+    <section id="gallery" className="bg-ivory py-24 lg:py-32">
       <div className="mx-auto max-w-content px-5 lg:px-10">
         <div className="mb-12 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="mb-3 text-xs tracking-widest2 text-champagne">{dict.gallery.kicker}</p>
-            <h2 className="font-display text-4xl text-warm-white sm:text-5xl">{dict.gallery.title}</h2>
+            <p className="mb-3 text-xs font-semibold tracking-widest2 text-champagne">{dict.gallery.kicker}</p>
+            <h2 className="font-display text-4xl text-charcoal sm:text-5xl">{dict.gallery.title}</h2>
           </div>
-          <p className="max-w-xs text-sm text-ivory/60">{dict.gallery.body}</p>
+          <p className="max-w-xs text-sm text-warm-grey">{dict.gallery.body}</p>
         </div>
 
         <div className="grid auto-rows-[180px] grid-cols-2 gap-3 sm:grid-cols-3 sm:auto-rows-[220px]">

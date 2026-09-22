@@ -13,8 +13,8 @@ html {
 }
 
 body {
-  background-color: #111111;
-  color: #f8f4ec;
+  background-color: #faf7f1;
+  color: #252321;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -40,7 +40,7 @@ body {
   bottom: -4px;
   height: 1px;
   width: 0;
-  background: #c9a45c;
+  background: #c6a15b;
   transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .gold-line:hover::after {
@@ -52,6 +52,6 @@ body {
 }
 
 ::selection {
-  background: #c9a45c;
-  color: #111111;
+  background: #c6a15b;
+  color: #252321;
 }

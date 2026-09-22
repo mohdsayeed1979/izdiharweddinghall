@@ -16,22 +16,22 @@ export default function Footer({ dict, locale }: { dict: Dictionary; locale: str
   ];
 
   return (
-    <footer className="border-t border-ivory/10 bg-warm-black pb-28 pt-16 lg:pb-16">
+    <footer className="border-t border-white/10 bg-charcoal pb-28 pt-16 lg:pb-16">
       <div className="mx-auto max-w-content px-5 lg:px-10">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link href={`/${locale}`} className="font-display text-2xl tracking-widest text-champagne">
               IZDIHAR
             </Link>
-            <p className="mt-4 max-w-xs text-sm text-ivory/60">{dict.footer.tagline}</p>
+            <p className="mt-4 max-w-xs text-sm text-white/60">{dict.footer.tagline}</p>
           </div>
 
           <div>
-            <p className="mb-4 text-xs tracking-widest2 text-ivory/50">{dict.footer.linksTitle}</p>
+            <p className="mb-4 text-xs tracking-widest2 text-white/50">{dict.footer.linksTitle}</p>
             <ul className="space-y-2">
               {links.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="text-sm text-ivory/70 hover:text-champagne transition-colors">
+                  <a href={l.href} className="text-sm text-white/70 hover:text-champagne transition-colors">
                     {l.label}
                   </a>
                 </li>
@@ -40,8 +40,8 @@ export default function Footer({ dict, locale }: { dict: Dictionary; locale: str
           </div>
 
           <div>
-            <p className="mb-4 text-xs tracking-widest2 text-ivory/50">{dict.footer.contactTitle}</p>
-            <ul className="space-y-2 text-sm text-ivory/70">
+            <p className="mb-4 text-xs tracking-widest2 text-white/50">{dict.footer.contactTitle}</p>
+            <ul className="space-y-2 text-sm text-white/70">
               <li>
                 <a href={`tel:${venue.contact.phone}`} className="hover:text-champagne transition-colors">
                   {venue.contact.phone}
@@ -62,12 +62,12 @@ export default function Footer({ dict, locale }: { dict: Dictionary; locale: str
           </div>
 
           <div>
-            <p className="mb-4 text-xs tracking-widest2 text-ivory/50">{dict.footer.languageTitle}</p>
-            <LanguageSwitcher locale={locale} />
+            <p className="mb-4 text-xs tracking-widest2 text-white/50">{dict.footer.languageTitle}</p>
+            <LanguageSwitcher locale={locale} theme="dark" />
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-ivory/10 pt-8 text-xs text-ivory/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-8 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Izdihar Wedding Hall. {dict.footer.rights}</p>
           <p>{dict.footer.sourceNote}</p>
         </div>

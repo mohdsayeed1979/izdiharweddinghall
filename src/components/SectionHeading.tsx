@@ -21,11 +21,13 @@ export default function SectionHeading({
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       className={align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}
     >
-      {kicker && <p className="mb-3 text-xs tracking-widest2 text-champagne">{kicker}</p>}
-      <h2 className="font-display text-balance text-4xl leading-tight text-warm-white sm:text-5xl">
+      {kicker && (
+        <p className="mb-3 text-xs font-semibold tracking-widest2 text-champagne">{kicker}</p>
+      )}
+      <h2 className="font-display text-balance text-4xl leading-tight text-charcoal sm:text-5xl">
         {title}
       </h2>
-      {body && <p className="mt-5 text-ivory/75 leading-relaxed">{body}</p>}
+      {body && <p className="mt-5 text-warm-grey leading-relaxed">{body}</p>}
     </motion.div>
   );
 }
