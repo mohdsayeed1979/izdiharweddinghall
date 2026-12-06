@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Izdihar Wedding Hall - verified venue content shared by all three sites.
-  Source: data/izdihar.json and FACT_CHECK.md in the original project
-  (ZafafWorld listing, inspected 2026-09-21). Do not add unverified facts.
+  Izdihar Wedding Hall - verified venue facts and services.
+  Source: ZafafWorld listing (inspected 2026-09-21), see FACT_CHECK.md in the original project.
+  Edit freely, but keep facts accurate. group = celebration | comfort | stay
 -->
 <venue>
   <name ar="قاعة الازدهار للأفراح والمناسبات" en="Izdihar Wedding Hall" />
@@ -14,17 +14,41 @@
   <pricing startingPriceSAR="350" depositPercent="25" />
   <capacity womenHall="350" />
   <features>
-    <feature key="bridalSuite" ar="جناح العروس" en="Bridal suite" />
-    <feature key="inHouseCatering" ar="ضيافة وتموين داخلي" en="In-house catering" />
-    <feature key="externalCatering" ar="يسمح بالتموين الخارجي" en="External catering allowed" />
-    <feature key="halal" ar="معتمد حلال" en="Halal certified" />
-    <feature key="prayerRoom" ar="مصلى" en="Prayer room" />
-    <feature key="valet" ar="خدمة صف السيارات" en="Valet parking" />
-    <feature key="privateParking" ar="مواقف خاصة" en="Private parking" />
-    <feature key="airportShuttle" ar="نقل من وإلى المطار" en="Airport shuttle" />
-    <feature key="concierge" ar="خدمة الكونسيرج" en="Concierge service" />
-    <feature key="rooms" ar="غرف إقامة للضيوف" en="Guest room accommodation" />
-    <feature key="restaurant" ar="مطعم داخل الفندق" en="On-site restaurant" />
-    <feature key="fitness" ar="مركز لياقة بدنية" en="Fitness center" />
+    <feature key="bridalSuite" group="celebration" ar="جناح العروس" en="Bridal suite">
+      <detail ar="جناح خاص للعروس للاستعداد والراحة قبل الزفة." en="A private suite for the bride to prepare and rest before her entrance." />
+    </feature>
+    <feature key="inHouseCatering" group="celebration" ar="ضيافة وتموين داخلي" en="In-house catering">
+      <detail ar="فريق ضيافة داخلي لخدمة ضيوفك طوال الحفل." en="An in-house hospitality team serving your guests throughout the evening." />
+    </feature>
+    <feature key="externalCatering" group="celebration" ar="يسمح بالتموين الخارجي" en="External catering welcome">
+      <detail ar="لك حرية اختيار مزود الضيافة المفضل لديك." en="You are free to bring the caterer of your choice." />
+    </feature>
+    <feature key="halal" group="celebration" ar="معتمد حلال" en="Halal certified">
+      <detail ar="ضيافة معتمدة حلال بالكامل." en="Fully halal-certified hospitality." />
+    </feature>
+    <feature key="prayerRoom" group="comfort" ar="مصلى" en="Prayer room">
+      <detail ar="مصلى هادئ ومجهز لضيوفك." en="A quiet, prepared prayer room for your guests." />
+    </feature>
+    <feature key="valet" group="comfort" ar="خدمة صف السيارات" en="Valet parking">
+      <detail ar="استقبال الضيوف عند المدخل وصف سياراتهم." en="Guests are received at the entrance and their cars parked for them." />
+    </feature>
+    <feature key="privateParking" group="comfort" ar="مواقف خاصة" en="Private parking">
+      <detail ar="مواقف خاصة متاحة لضيوف الحفل." en="Private parking available for your guests." />
+    </feature>
+    <feature key="concierge" group="comfort" ar="خدمة الكونسيرج" en="Concierge service">
+      <detail ar="فريق كونسيرج لتلبية طلبات ضيوفك." en="A concierge team on hand for your guests' requests." />
+    </feature>
+    <feature key="rooms" group="stay" ar="غرف إقامة للضيوف" en="Guest room accommodation">
+      <detail ar="غرف فندقية لإقامة العائلة والضيوف القادمين من خارج الرياض." en="Hotel rooms for family and guests travelling from outside Riyadh." />
+    </feature>
+    <feature key="airportShuttle" group="stay" ar="نقل من وإلى المطار" en="Airport shuttle">
+      <detail ar="خدمة نقل من وإلى المطار." en="Transfers to and from the airport." />
+    </feature>
+    <feature key="restaurant" group="stay" ar="مطعم داخل الفندق" en="On-site restaurant">
+      <detail ar="مطعم داخل المبنى لضيوفك المقيمين." en="An on-site restaurant for staying guests." />
+    </feature>
+    <feature key="fitness" group="stay" ar="مركز لياقة بدنية" en="Fitness center">
+      <detail ar="مركز لياقة للضيوف المقيمين." en="A fitness center for staying guests." />
+    </feature>
   </features>
 </venue>

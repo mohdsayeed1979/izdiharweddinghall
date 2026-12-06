@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  GALLERY CAPTIONS (optional)
+  Every picture in Content/gallery appears automatically. Add an <image> entry here only when you
+  want a better description, a caption, or a category (categories become filter buttons on the
+  Gallery page; give each category a label in strings.xml as cat.<name>).
+
+  <image file="my-new-photo.jpg" category="ballroom">
+    <alt ar="وصف الصورة" en="Photo description" />
+    <caption ar="تعليق اختياري" en="Optional caption" />
+  </image>
+-->
+<gallery>
+  <image file="izdihar-venue-01.webp" category="ballroom">
+    <alt ar="القاعة الكبرى وسقف الكريستال فوق الكوشة" en="The grand hall with its crystal ceiling above the kosha" />
+    <caption ar="سقف الكريستال" en="The crystal ceiling" />
+  </image>
+  <image file="izdihar-venue-02.webp" category="ballroom">
+    <alt ar="القاعة بإضاءة المساء والجلسات الجانبية" en="The hall in evening light with lounge seating" />
+    <caption ar="أجواء المساء" en="Evening ambience" />
+  </image>
+  <image file="izdihar-venue-03.webp" category="themes">
+    <alt ar="سقف من الورد المعلق وممشى عاكس" en="A hanging floral ceiling above a mirrored walkway" />
+    <caption ar="سماء من الورد" en="A sky of flowers" />
+  </image>
+  <image file="izdihar-venue-04.webp" category="themes">
+    <alt ar="تنسيق بطابع الحديقة مع النخيل وأرضية خشبية" en="A garden-themed setting with palms and a wooden dance floor" />
+    <caption ar="طابع الحديقة" en="Garden theme" />
+  </image>
+  <image file="izdihar-venue-06.webp" category="kosha">
+    <alt ar="كوشة بأقواس منحوتة بنقوش الأشجار" en="A kosha of sculpted arches with tree-of-life cut-outs" />
+    <caption ar="أقواس منحوتة" en="Sculpted arches" />
+  </image>
+  <image file="izdihar-venue-07.webp" category="details">
+    <alt ar="ركن مزين بالورد والمرايا" en="A corner dressed with flowers and mirrors" />
+    <caption ar="لمسات الورد" en="Floral touches" />
+  </image>
+  <image file="izdihar-venue-08.webp" category="kosha">
+    <alt ar="ثريات كريستال فوق كوشة على شكل قبة من الورد الأبيض" en="Crystal chandeliers above a white floral dome kosha" />
+    <caption ar="قبة الورد" en="The floral dome" />
+  </image>
+  <image file="izdihar-venue-09.webp" category="ballroom">
+    <alt ar="الكوشة المزينة بالورد تحت ستائر الكريستال" en="The flower-dressed kosha beneath crystal curtains" />
+    <caption ar="الكوشة" en="The kosha" />
+  </image>
+
+  <!-- Pictures of the halls (Content/halls/<hall id>/) can be described here too -->
+  <image file="01-kosha.webp">
+    <alt ar="الكوشة المزينة بالورد تحت ستائر الكريستال" en="The flower-dressed kosha beneath crystal curtains" />
+    <caption ar="الكوشة" en="The kosha" />
+  </image>
+  <image file="02-crystal-ceiling.webp">
+    <alt ar="سقف الكريستال فوق القاعة النسائية" en="The crystal ceiling above the ladies' hall" />
+    <caption ar="سقف الكريستال" en="The crystal ceiling" />
+  </image>
+  <image file="03-evening.webp">
+    <alt ar="القاعة بإضاءة المساء والجلسات الجانبية" en="The hall in evening light with lounge seating" />
+    <caption ar="أجواء المساء" en="Evening ambience" />
+  </image>
+  <image file="04-floral-corner.webp">
+    <alt ar="ركن مزين بالورد والمرايا" en="A corner dressed with flowers and mirrors" />
+    <caption ar="لمسات الورد" en="Floral touches" />
+  </image>
+</gallery>

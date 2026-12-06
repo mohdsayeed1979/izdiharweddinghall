@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Every label on the website, in Arabic (ar) and English (en).
+  Change any text here; the website picks it up immediately.
+  {0}, {1} ... are placeholders filled in by the site.
+-->
+<strings>
+  <!-- Navigation -->
+  <s k="skip" ar="تخطي إلى المحتوى" en="Skip to content" />
+  <s k="nav.home" ar="الرئيسية" en="Home" />
+  <s k="nav.halls" ar="القاعات" en="Halls" />
+  <s k="nav.gallery" ar="معرض الصور" en="Gallery" />
+  <s k="nav.services" ar="الخدمات" en="Services" />
+  <s k="nav.contact" ar="الحجز والتواصل" en="Book &amp; Contact" />
+  <s k="nav.book" ar="احجزي موعدك" en="Book your date" />
+  <s k="nav.menu" ar="القائمة" en="Menu" />
+  <s k="nav.close" ar="إغلاق" en="Close" />
+  <s k="lang.label" ar="تغيير اللغة" en="Change language" />
+
+  <!-- Page titles and descriptions -->
+  <s k="page.home" ar="قاعة أفراح نسائية فاخرة في الرياض" en="Luxury Ladies' Wedding Hall in Riyadh" />
+  <s k="page.halls" ar="القاعات" en="The Halls" />
+  <s k="page.gallery" ar="معرض الصور" en="Gallery" />
+  <s k="page.services" ar="الخدمات والأسعار" en="Services &amp; Pricing" />
+  <s k="page.contact" ar="الحجز والتواصل" en="Book &amp; Contact" />
+  <s k="meta.home" ar="قاعة الازدهار للأفراح والمناسبات في الرياض: قاعة نسائية تتسع لـ 350 ضيفة بسقف من الكريستال، جناح للعروس، وضيافة معتمدة حلال. الأسعار تبدأ من 350 ريال للضيف." en="Izdihar Wedding Hall, Riyadh: a ladies' ballroom for 350 guests with a crystal ceiling, bridal suite and halal-certified hospitality. From SAR 350 per guest." />
+  <s k="meta.halls" ar="تعرّفي على القاعة النسائية الكبرى في قاعة الازدهار بالرياض: 350 ضيفة، سقف كريستال، كوشة وممشى للزفة." en="Discover the Grand Ladies' Hall at Izdihar, Riyadh: 350 guests, crystal ceiling, kosha stage and bridal walkway." />
+  <s k="meta.gallery" ar="صور قاعة الازدهار للأفراح في الرياض: القاعة، الكوشة، وتفاصيل الحفل." en="Photos of Izdihar Wedding Hall in Riyadh: the ballroom, kosha designs and celebration details." />
+  <s k="meta.services" ar="خدمات قاعة الازدهار: جناح العروس، ضيافة داخلية وخارجية، صف السيارات، مصلى، إقامة ونقل من المطار. تبدأ الأسعار من 350 ريال للضيف." en="Izdihar services: bridal suite, in-house or external catering, valet, prayer room, accommodation and airport shuttle. From SAR 350 per guest." />
+  <s k="meta.contact" ar="احجزي موعدك في قاعة الازدهار بالرياض. تواصلي معنا عبر واتساب أو الهاتف أو نموذج الحجز." en="Book your date at Izdihar Wedding Hall, Riyadh, by WhatsApp, phone or our enquiry form." />
+
+  <!-- Hero -->
+  <s k="hero.eyebrow" ar="الرياض · قاعة أفراح نسائية" en="Riyadh · Ladies' wedding hall" />
+  <s k="hero.title" ar="ليلة من نور" en="A night of light" />
+  <s k="hero.title2" ar="تُروى بأصالة نجد" en="told in the spirit of Najd" />
+  <s k="hero.lead" ar="قاعة الازدهار للأفراح والمناسبات: سقف من الكريستال، وكوشة من الورد، وضيافة سعودية أصيلة لليلة العمر." en="Izdihar Wedding Hall: a crystal ceiling, a kosha of flowers and true Saudi hospitality for the night of your life." />
+  <s k="hero.cta" ar="احجزي موعدك" en="Book your date" />
+  <s k="hero.cta2" ar="شاهدي القاعة" en="See the hall" />
+  <s k="hero.scroll" ar="اكتشفي المزيد" en="Discover more" />
+
+  <!-- Quick facts -->
+  <s k="facts.capacity" ar="ضيفة في القاعة النسائية" en="guests in the ladies' hall" />
+  <s k="facts.price" ar="ريال للضيف، تبدأ الأسعار من" en="SAR per guest, starting from" />
+  <s k="facts.price.short" ar="ريال للضيف" en="SAR / guest" />
+  <s k="facts.from" ar="ابتداءً من" en="From" />
+  <s k="facts.deposit" ar="عربون لتأكيد الحجز" en="deposit to confirm your date" />
+  <s k="facts.halal" ar="ضيافة معتمدة حلال" en="Halal-certified hospitality" />
+  <s k="sar" ar="ر.س" en="SAR" />
+
+  <!-- Intro -->
+  <s k="intro.eyebrow" ar="أهلاً بكِ في الازدهار" en="Welcome to Izdihar" />
+  <s k="intro.title" ar="حيث تلتقي الأصالة بالفخامة" en="Where heritage meets splendour" />
+  <s k="intro.body" ar="في قلب الرياض، صُممت قاعة الازدهار لتحتضن أجمل لحظاتك. قاعة نسائية تتسع لـ 350 ضيفة، يعلوها سقف من خيوط الكريستال المتلألئة، وتتوسطها كوشة من الورد وممشى لامع لزفتك." en="In the heart of Riyadh, Izdihar was created to hold your most precious moments: a ladies' hall for 350 guests beneath a shimmering crystal ceiling, with a kosha of flowers and a gleaming walkway for your entrance." />
+  <s k="intro.body2" ar="ومن جناح العروس إلى خدمة صف السيارات والإقامة لضيوفك، نهتم بكل تفصيل لتعيشي ليلتك بكل طمأنينة." en="From the bridal suite to valet parking and rooms for your guests, every detail is looked after so you can simply live your night." />
+  <s k="intro.more" ar="اكتشفي القاعة" en="Explore the hall" />
+
+  <!-- Features -->
+  <s k="features.eyebrow" ar="كل ما تحتاجينه" en="Everything you need" />
+  <s k="features.title" ar="خدمات تليق بليلتك" en="Services worthy of your night" />
+  <s k="features.lead" ar="خدمات متكاملة تحت سقف واحد، من الاستعداد حتى آخر ضيفة." en="Everything under one roof, from getting ready to the last guest's farewell." />
+  <s k="features.all" ar="جميع الخدمات والأسعار" en="All services &amp; pricing" />
+
+  <!-- Halls -->
+  <s k="halls.eyebrow" ar="قاعاتنا" en="Our halls" />
+  <s k="halls.title" ar="مساحات صُممت للفرح" en="Spaces designed for joy" />
+  <s k="halls.lead" ar="اكتشفي قاعاتنا وتفاصيلها. سنضيف المزيد من القاعات والصور قريباً." en="Discover our halls and their details. More halls and photos are coming soon." />
+  <s k="hall.capacity" ar="ضيفة" en="guests" />
+  <s k="hall.capacity.label" ar="السعة" en="Capacity" />
+  <s k="hall.section" ar="القسم" en="Section" />
+  <s k="hall.from" ar="الأسعار" en="Pricing" />
+  <s k="hall.cta" ar="استفسري عن هذه القاعة" en="Enquire about this hall" />
+  <s k="hall.view" ar="تفاصيل القاعة" en="View the hall" />
+  <s k="hall.photos" ar="صور القاعة" en="Hall photos" />
+
+  <!-- Gallery -->
+  <s k="gallery.eyebrow" ar="لحظات من الازدهار" en="Moments at Izdihar" />
+  <s k="gallery.title" ar="معرض الصور" en="The gallery" />
+  <s k="gallery.lead" ar="لمحات من القاعة والكوشة وتفاصيل الاحتفال." en="Glimpses of the hall, the kosha and the details of a celebration." />
+  <s k="gallery.all" ar="الكل" en="All" />
+  <s k="gallery.photo" ar="صورة" en="photo" />
+  <s k="gallery.viewall" ar="عرض كل الصور" en="View the full gallery" />
+  <s k="gallery.close" ar="إغلاق" en="Close" />
+  <s k="gallery.prev" ar="السابقة" en="Previous" />
+  <s k="gallery.next" ar="التالية" en="Next" />
+  <s k="gallery.count" ar="صورة" en="photos" />
+  <s k="cat.ballroom" ar="القاعة" en="The hall" />
+  <s k="cat.kosha" ar="الكوشة" en="Kosha" />
+  <s k="cat.themes" ar="أفكار التنسيق" en="Themes" />
+  <s k="cat.details" ar="التفاصيل" en="Details" />
+
+  <!-- Journey -->
+  <s k="journey.eyebrow" ar="خطوات الحجز" en="How to book" />
+  <s k="journey.title" ar="من أول زيارة حتى ليلة العمر" en="From your first visit to the big night" />
+  <s k="journey.1.t" ar="تواصلي معنا" en="Reach out" />
+  <s k="journey.1.d" ar="راسلينا عبر واتساب أو نموذج الحجز لمعرفة التواريخ المتاحة." en="Message us on WhatsApp or through the form to check available dates." />
+  <s k="journey.2.t" ar="زوري القاعة" en="Visit the hall" />
+  <s k="journey.2.d" ar="شاهدي القاعة وجناح العروس بنفسك وناقشي تفاصيل حفلك." en="See the hall and bridal suite in person and talk through your plans." />
+  <s k="journey.3.t" ar="أكّدي حجزك" en="Confirm your date" />
+  <s k="journey.3.d" ar="يُثبَّت التاريخ بدفع عربون 25٪ من قيمة الحجز." en="Your date is secured with a 25% deposit." />
+  <s k="journey.4.t" ar="احتفلي" en="Celebrate" />
+  <s k="journey.4.d" ar="نهتم بالتفاصيل لتعيشي ليلتك مع أحبتك." en="We take care of the details while you celebrate with your loved ones." />
+
+  <!-- Services page -->
+  <s k="services.eyebrow" ar="الخدمات" en="Services" />
+  <s k="services.title" ar="كل ما تحتاجه ليلتك" en="All your night needs" />
+  <s k="services.lead" ar="خدمات قاعة الازدهار كما هي مدرجة رسمياً، لتخططي بثقة." en="Izdihar's services exactly as officially listed, so you can plan with confidence." />
+  <s k="group.celebration" ar="الاحتفال والضيافة" en="Celebration &amp; hospitality" />
+  <s k="group.celebration.lead" ar="من استعداد العروس حتى مائدة الضيافة." en="From the bride's preparation to the hospitality table." />
+  <s k="group.comfort" ar="راحة الضيوف" en="Guest comfort" />
+  <s k="group.comfort.lead" ar="وصول سهل وراحة لكل ضيفة." en="Easy arrival and comfort for every guest." />
+  <s k="group.stay" ar="الإقامة والسفر" en="Stay &amp; travel" />
+  <s k="group.stay.lead" ar="لضيوفك القادمين من خارج الرياض." en="For guests travelling from outside Riyadh." />
+
+  <!-- Pricing -->
+  <s k="pricing.eyebrow" ar="الأسعار" en="Pricing" />
+  <s k="pricing.title" ar="أسعار واضحة" en="Clear pricing" />
+  <s k="pricing.from" ar="تبدأ من" en="Starting from" />
+  <s k="pricing.unit" ar="ريال للضيف" en="SAR per guest" />
+  <s k="pricing.deposit" ar="عربون الحجز" en="Booking deposit" />
+  <s k="pricing.capacity" ar="سعة القاعة النسائية" en="Ladies' hall capacity" />
+  <s k="pricing.note" ar="السعر النهائي يعتمد على التاريخ وعدد الضيوف والخدمات المختارة. تواصلي معنا لعرض سعر مفصل." en="Final pricing depends on the date, guest count and services chosen. Contact us for a detailed quote." />
+  <s k="pricing.cta" ar="اطلبي عرض سعر" en="Request a quote" />
+
+  <!-- Call to action -->
+  <s k="cta.eyebrow" ar="ليلتك تبدأ هنا" en="Your night begins here" />
+  <s k="cta.title" ar="هل حددتِ تاريخ الفرح؟" en="Have you set the date?" />
+  <s k="cta.lead" ar="تواصلي معنا اليوم لمعرفة التواريخ المتاحة وتفاصيل الحجز." en="Contact us today for available dates and booking details." />
+  <s k="cta.whatsapp" ar="راسلينا على واتساب" en="Message us on WhatsApp" />
+  <s k="cta.call" ar="اتصلي بنا" en="Call us" />
+
+  <!-- Contact page -->
+  <s k="contact.eyebrow" ar="الحجز والتواصل" en="Book &amp; contact" />
+  <s k="contact.title" ar="لنبدأ التخطيط لليلتك" en="Let's start planning your night" />
+  <s k="contact.lead" ar="أرسلي طلبك وسيتواصل معك فريق الحجوزات في أقرب وقت. للرد الأسرع، راسلينا على واتساب." en="Send your request and our bookings team will contact you shortly. For the fastest reply, message us on WhatsApp." />
+  <s k="contact.phone" ar="الهاتف" en="Phone" />
+  <s k="contact.whatsapp" ar="واتساب" en="WhatsApp" />
+  <s k="contact.email" ar="البريد الإلكتروني" en="Email" />
+  <s k="contact.location" ar="الموقع" en="Location" />
+  <s k="contact.map" ar="افتحي الموقع في الخرائط" en="Open in Maps" />
+  <s k="contact.formtitle" ar="نموذج طلب الحجز" en="Booking enquiry" />
+
+  <!-- Form -->
+  <s k="form.name" ar="الاسم الكامل" en="Full name" />
+  <s k="form.phone" ar="رقم الجوال" en="Mobile number" />
+  <s k="form.email" ar="البريد الإلكتروني" en="Email" />
+  <s k="form.type" ar="نوع المناسبة" en="Occasion" />
+  <s k="form.hall" ar="القاعة" en="Hall" />
+  <s k="form.date" ar="التاريخ المفضل" en="Preferred date" />
+  <s k="form.guests" ar="عدد الضيوف المتوقع" en="Expected guests" />
+  <s k="form.message" ar="تفاصيل إضافية" en="Anything else we should know" />
+  <s k="form.optional" ar="اختياري" en="optional" />
+  <s k="form.send" ar="إرسال الطلب" en="Send request" />
+  <s k="form.privacy" ar="نستخدم بياناتك فقط للتواصل معك بخصوص طلبك." en="We only use your details to contact you about your request." />
+  <s k="form.type.wedding" ar="حفل زفاف" en="Wedding" />
+  <s k="form.type.engagement" ar="ملكة / خطوبة" en="Milkah / engagement" />
+  <s k="form.type.reception" ar="حفل استقبال" en="Reception" />
+  <s k="form.type.other" ar="مناسبة أخرى" en="Other occasion" />
+  <s k="form.hall.undecided" ar="لم أقرر بعد" en="Not decided yet" />
+  <s k="form.err.name" ar="يرجى كتابة الاسم." en="Please enter your name." />
+  <s k="form.err.phone" ar="يرجى كتابة رقم جوال صحيح." en="Please enter a valid mobile number." />
+  <s k="form.err.email" ar="البريد الإلكتروني غير صحيح." en="The email address is not valid." />
+  <s k="form.err.guests" ar="يرجى كتابة عدد ضيوف صحيح." en="Please enter a valid number of guests." />
+  <s k="form.err.date" ar="يرجى اختيار تاريخ قادم." en="Please choose a future date." />
+  <s k="form.thanks.title" ar="شكراً لكِ، وصل طلبك" en="Thank you, we have your request" />
+  <s k="form.thanks.body" ar="سيتواصل معك فريق الحجوزات قريباً. لتسريع الرد، أرسلي الطلب عبر واتساب أيضاً." en="Our bookings team will be in touch soon. For a faster reply, send it to us on WhatsApp too." />
+  <s k="form.thanks.ref" ar="رقم الطلب" en="Reference" />
+  <s k="form.thanks.whatsapp" ar="إرسال عبر واتساب" en="Send via WhatsApp" />
+
+  <!-- WhatsApp messages -->
+  <s k="wa.default" ar="السلام عليكم، أود الاستفسار عن حجز قاعة الازدهار." en="Hello, I would like to ask about booking Izdihar Wedding Hall." />
+  <s k="wa.enquiry" ar="السلام عليكم، طلب حجز رقم {0}&#10;الاسم: {1}&#10;المناسبة: {2}&#10;القاعة: {3}&#10;التاريخ: {4}&#10;عدد الضيوف: {5}" en="Hello, booking request {0}&#10;Name: {1}&#10;Occasion: {2}&#10;Hall: {3}&#10;Date: {4}&#10;Guests: {5}" />
+
+  <!-- Footer -->
+  <s k="footer.tagline" ar="قاعة أفراح نسائية في الرياض، حيث تبدأ أجمل الحكايات." en="A ladies' wedding hall in Riyadh, where the most beautiful stories begin." />
+  <s k="footer.explore" ar="استكشفي" en="Explore" />
+  <s k="footer.reach" ar="تواصلي معنا" en="Get in touch" />
+  <s k="footer.rights" ar="جميع الحقوق محفوظة." en="All rights reserved." />
+</strings>

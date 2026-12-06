@@ -1,0 +1,96 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeFile="Site.master.vb" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html lang="<%= Lang %>" dir="<%= TextDir %>">
+<head runat="server">
+    <meta charset="utf-8" />
+    <script>document.documentElement.className += " js";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B2420" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&amp;family=Tajawal:wght@300;400;500;700&amp;family=Marcellus&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet" />
+    <link href="Content/css/site.css" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F2E2A'/%3E%3Cpath d='M16 6l9 14H7z' fill='%23C08A5B'/%3E%3Cpath d='M16 13l4.5 7h-9z' fill='%230F2E2A'/%3E%3C/svg%3E" />
+    <asp:Literal ID="ltlHead" runat="server" />
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body class="theme-najdi lang-<%= Lang %>" data-l-close="<%: T("gallery.close") %>" data-l-prev="<%: T("gallery.prev") %>" data-l-next="<%: T("gallery.next") %>">
+    <a class="skip-link" href="#main"><%: T("skip") %></a>
+
+    <header class="site-header" data-header>
+        <div class="container site-header__inner">
+            <a class="brand" href="Default.aspx" aria-label="<%: Venue.Name %>">
+                <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M20 3l15 26H5z" fill="none" stroke="currentColor" stroke-width="1.4" />
+                    <path d="M20 13l8 14H12z" fill="currentColor" opacity=".9" />
+                    <path d="M5 35h30" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+                <span class="brand__text">
+                    <span class="brand__ar">الازدهار</span>
+                    <span class="brand__en">IZDIHAR</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" data-nav aria-label="<%: T("nav.menu") %>">
+                <a class="<%= NavClass("Default.aspx") %>" href="Default.aspx"><%: T("nav.home") %></a>
+                <a class="<%= NavClass("Halls.aspx") %>" href="Halls.aspx"><%: T("nav.halls") %></a>
+                <a class="<%= NavClass("Gallery.aspx") %>" href="Gallery.aspx"><%: T("nav.gallery") %></a>
+                <a class="<%= NavClass("Services.aspx") %>" href="Services.aspx"><%: T("nav.services") %></a>
+                <a class="<%= NavClass("Contact.aspx") %>" href="Contact.aspx"><%: T("nav.contact") %></a>
+                <a class="site-nav__lang-mobile" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+            </nav>
+
+            <div class="site-header__actions">
+                <a class="lang-switch" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>" aria-label="<%: T("lang.label") %>"><%: OtherLangLabel %></a>
+                <a class="btn btn--tan btn--sm" href="Contact.aspx"><%: T("nav.book") %></a>
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="<%: T("nav.menu") %>">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <form id="form1" runat="server">
+        <main id="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+    </form>
+
+    <footer class="site-footer">
+        <div class="frieze frieze--tan" aria-hidden="true"></div>
+        <div class="container site-footer__grid">
+            <div class="site-footer__brand">
+                <p class="site-footer__name"><%: Venue.Name %></p>
+                <p class="site-footer__tagline"><%: T("footer.tagline") %></p>
+                <p class="site-footer__city"><%= Icon("pin") %> <%: Venue.City %></p>
+            </div>
+            <div>
+                <h2 class="site-footer__title"><%: T("footer.explore") %></h2>
+                <ul class="site-footer__links">
+                    <li><a href="Halls.aspx"><%: T("nav.halls") %></a></li>
+                    <li><a href="Gallery.aspx"><%: T("nav.gallery") %></a></li>
+                    <li><a href="Services.aspx"><%: T("nav.services") %></a></li>
+                    <li><a href="Contact.aspx"><%: T("nav.contact") %></a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__title"><%: T("footer.reach") %></h2>
+                <ul class="site-footer__links site-footer__contact">
+                    <li><a href="<%: TelUrl() %>" dir="ltr"><%= Icon("phone") %> <%: Venue.PhoneDisplay %></a></li>
+                    <li><a href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%= Icon("whatsapp") %> <%: T("contact.whatsapp") %></a></li>
+                    <li><a href="<%: MailUrl() %>"><%= Icon("mail") %> <%: Venue.Email %></a></li>
+                    <li><a href="<%: Venue.MapUrl %>" target="_blank" rel="noopener"><%= Icon("pin") %> <%: T("contact.map") %></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container site-footer__bottom">
+            <span>&copy; <span data-year></span> <%: Venue.Name %>. <%: T("footer.rights") %></span>
+            <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+        </div>
+    </footer>
+
+    <a class="wa-float" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener" aria-label="<%: T("cta.whatsapp") %>"><%= Icon("whatsapp") %></a>
+
+    <script src="Content/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HALLS — add one <hall> block per hall.
+
+  id        short English name without spaces, e.g. "mens-hall". Also the image folder name.
+  capacity  number of guests
+  featured  "true" for the hall shown first on the home page
+  folder    (optional) image folder. Default: ~/Content/halls/<id>
+            Put the hall's pictures in that folder; they appear automatically, sorted by file name.
+            The first picture is the cover. Name them 01-xxx.webp, 02-xxx.webp ... to control the order.
+
+  Example of a second hall (copy, fill in, then create Content/halls/mens-hall/ with pictures):
+
+  <hall id="mens-hall" capacity="400">
+    <name ar="قاعة الرجال" en="Men's Hall" />
+    <section ar="قسم الرجال" en="Men's section" />
+    <tagline ar="..." en="..." />
+    <description><ar>...</ar><en>...</en></description>
+    <highlight ar="..." en="..." />
+  </hall>
+-->
+<halls>
+  <hall id="womens-hall" capacity="350" featured="true">
+    <name ar="القاعة النسائية الكبرى" en="The Grand Ladies' Hall" />
+    <section ar="قسم النساء" en="Women's section" />
+    <tagline ar="سقف من الكريستال، وكوشة من الورد، وليلة لا تُنسى" en="A ceiling of crystal, a kosha of flowers, a night to remember" />
+    <description>
+      <ar>قاعة نسائية تتسع لـ 350 ضيفة، يعلوها سقف من خيوط الكريستال المتلألئة، وتتوسطها كوشة مزينة بالورد الأبيض والوردي وممشى لامع للزفة، مع جلسات مريحة على جانبي القاعة وشاشات عرض.</ar>
+      <en>A ladies' ballroom for 350 guests beneath a cascading crystal-strand ceiling, with a flower-dressed kosha stage, a gleaming walkway for the bride's entrance, lounge seating along both sides and display screens.</en>
+    </description>
+    <highlight ar="تتسع لـ 350 ضيفة" en="Up to 350 guests" />
+    <highlight ar="سقف كريستال معلق" en="Suspended crystal ceiling" />
+    <highlight ar="كوشة وممشى للزفة" en="Kosha stage and bridal walkway" />
+    <highlight ar="جناح خاص للعروس" en="Private bridal suite" />
+  </hall>
+</halls>
