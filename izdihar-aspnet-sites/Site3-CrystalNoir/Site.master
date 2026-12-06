@@ -1,0 +1,100 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeFile="Site.master.vb" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html lang="<%= Lang %>" dir="<%= TextDir %>">
+<head runat="server">
+    <meta charset="utf-8" />
+    <script>document.documentElement.className += " js";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B0C10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0C10'/%3E%3Cpath d='M16 5l6 11-6 11-6-11z' fill='none' stroke='%239FC3D9' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <asp:Literal ID="ltlHead" runat="server" />
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body class="theme-crystal lang-<%= Lang %>" data-l-close="<%: T("gallery.close") %>" data-l-prev="<%: T("gallery.prev") %>" data-l-next="<%: T("gallery.next") %>">
+    <a class="skip-link" href="#main"><%: T("skip") %></a>
+
+    <header class="bar" data-header>
+        <div class="bar__inner">
+            <a class="wordmark" href="Default.aspx" aria-label="<%: Venue.Name %>">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l6 10-6 10-6-10z" fill="none" stroke="currentColor" stroke-width="1.2" /><path d="M6 12h12" stroke="currentColor" stroke-width="1.2" /></svg>
+                <span class="wordmark__en">IZDIHAR</span>
+                <span class="wordmark__ar">الازدهار</span>
+            </a>
+            <nav class="bar__nav" aria-label="<%: T("nav.menu") %>">
+                <a class="<%= NavClass("Halls.aspx") %>" href="Halls.aspx"><%: T("nav.halls") %></a>
+                <a class="<%= NavClass("Gallery.aspx") %>" href="Gallery.aspx"><%: T("nav.gallery") %></a>
+                <a class="<%= NavClass("Services.aspx") %>" href="Services.aspx"><%: T("nav.services") %></a>
+            </nav>
+            <div class="bar__actions">
+                <a class="bar__lang" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>" aria-label="<%: T("lang.label") %>"><%: If(IsAr, "EN", "ع") %></a>
+                <a class="btn btn--ice btn--sm bar__book" href="Contact.aspx"><%: T("nav.book") %></a>
+                <button type="button" class="menu-btn" data-nav-toggle aria-expanded="false" aria-controls="overlay">
+                    <span class="menu-btn__label"><%: T("nav.menu") %></span>
+                    <span class="menu-btn__lines"><i></i><i></i></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <%-- Full-screen menu (all screen sizes) --%>
+    <div class="overlay" id="overlay" data-nav>
+        <div class="overlay__grid">
+            <nav class="overlay__nav" aria-label="<%: T("nav.menu") %>">
+                <a href="Default.aspx"><span>01</span><%: T("nav.home") %></a>
+                <a href="Halls.aspx"><span>02</span><%: T("nav.halls") %></a>
+                <a href="Gallery.aspx"><span>03</span><%: T("nav.gallery") %></a>
+                <a href="Services.aspx"><span>04</span><%: T("nav.services") %></a>
+                <a href="Contact.aspx"><span>05</span><%: T("nav.contact") %></a>
+            </nav>
+            <div class="overlay__side">
+                <img src="<%: GalleryAt(0).Url %>" alt="" loading="lazy" />
+                <div class="overlay__contact">
+                    <a href="<%: TelUrl() %>" dir="ltr"><%: Venue.PhoneDisplay %></a>
+                    <a href="<%: MailUrl() %>"><%: Venue.Email %></a>
+                    <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form id="form1" runat="server">
+        <main id="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+    </form>
+
+    <footer class="foot">
+        <div class="container foot__grid">
+            <div>
+                <p class="foot__lead"><%: T("footer.tagline") %></p>
+                <a class="btn btn--ice" href="Contact.aspx"><%: T("nav.book") %></a>
+            </div>
+            <div class="foot__col">
+                <h2><%: T("footer.explore") %></h2>
+                <a href="Halls.aspx"><%: T("nav.halls") %></a>
+                <a href="Gallery.aspx"><%: T("nav.gallery") %></a>
+                <a href="Services.aspx"><%: T("nav.services") %></a>
+                <a href="Contact.aspx"><%: T("nav.contact") %></a>
+            </div>
+            <div class="foot__col">
+                <h2><%: T("footer.reach") %></h2>
+                <a href="<%: TelUrl() %>" dir="ltr"><%: Venue.PhoneDisplay %></a>
+                <a href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%: T("contact.whatsapp") %></a>
+                <a href="<%: MailUrl() %>"><%: Venue.Email %></a>
+                <a href="<%: Venue.MapUrl %>" target="_blank" rel="noopener"><%: T("contact.map") %></a>
+            </div>
+        </div>
+        <p class="foot__giant" aria-hidden="true">IZDIHAR</p>
+        <div class="container foot__bottom">
+            <span>&copy; <span data-year></span> <%: Venue.Name %> — <%: Venue.City %></span>
+            <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+        </div>
+    </footer>
+
+    <a class="wa-float" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener" aria-label="<%: T("cta.whatsapp") %>"><%= Icon("whatsapp") %></a>
+    <script src="<%: Asset("~/Content/js/site.js") %>" defer></script>
+</body>
+</html>
