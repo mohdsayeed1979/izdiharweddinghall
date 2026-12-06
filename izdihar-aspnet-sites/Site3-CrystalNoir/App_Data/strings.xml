@@ -31,9 +31,9 @@
 
   <!-- Hero -->
   <s k="hero.eyebrow" ar="الرياض · قاعة أفراح نسائية" en="Riyadh · Ladies' wedding hall" />
-  <s k="hero.title" ar="ليلة من نور" en="A night of light" />
-  <s k="hero.title2" ar="تُروى بأصالة نجد" en="told in the spirit of Najd" />
-  <s k="hero.lead" ar="قاعة الازدهار للأفراح والمناسبات: سقف من الكريستال، وكوشة من الورد، وضيافة سعودية أصيلة لليلة العمر." en="Izdihar Wedding Hall: a crystal ceiling, a kosha of flowers and true Saudi hospitality for the night of your life." />
+  <s k="hero.title" ar="ليلة بلون" en="A night in" />
+  <s k="hero.title2" ar="الكريستال" en="crystal" />
+  <s k="hero.lead" ar="تحت سقف من آلاف خيوط الكريستال، تتألق قاعة الازدهار لـ 350 ضيفة في ليلة بريقها لا يُنسى." en="Beneath thousands of crystal strands, Izdihar shines for 350 guests on a night of unforgettable brilliance." />
   <s k="hero.cta" ar="احجزي موعدك" en="Book your date" />
   <s k="hero.cta2" ar="شاهدي القاعة" en="See the hall" />
   <s k="hero.scroll" ar="اكتشفي المزيد" en="Discover more" />
@@ -49,7 +49,7 @@
 
   <!-- Intro -->
   <s k="intro.eyebrow" ar="أهلاً بكِ في الازدهار" en="Welcome to Izdihar" />
-  <s k="intro.title" ar="حيث تلتقي الأصالة بالفخامة" en="Where heritage meets splendour" />
+  <s k="intro.title" ar="بريق يليق بكِ" en="Brilliance, made for you" />
   <s k="intro.body" ar="في قلب الرياض، صُممت قاعة الازدهار لتحتضن أجمل لحظاتك. قاعة نسائية تتسع لـ 350 ضيفة، يعلوها سقف من خيوط الكريستال المتلألئة، وتتوسطها كوشة من الورد وممشى لامع لزفتك." en="In the heart of Riyadh, Izdihar was created to hold your most precious moments: a ladies' hall for 350 guests beneath a shimmering crystal ceiling, with a kosha of flowers and a gleaming walkway for your entrance." />
   <s k="intro.body2" ar="ومن جناح العروس إلى خدمة صف السيارات والإقامة لضيوفك، نهتم بكل تفصيل لتعيشي ليلتك بكل طمأنينة." en="From the bridal suite to valet parking and rooms for your guests, every detail is looked after so you can simply live your night." />
   <s k="intro.more" ar="اكتشفي القاعة" en="Explore the hall" />
@@ -123,7 +123,7 @@
 
   <!-- Call to action -->
   <s k="cta.eyebrow" ar="ليلتك تبدأ هنا" en="Your night begins here" />
-  <s k="cta.title" ar="هل حددتِ تاريخ الفرح؟" en="Have you set the date?" />
+  <s k="cta.title" ar="احجزي ليلتكِ المتألقة" en="Reserve your radiant night" />
   <s k="cta.lead" ar="تواصلي معنا اليوم لمعرفة التواريخ المتاحة وتفاصيل الحجز." en="Contact us today for available dates and booking details." />
   <s k="cta.whatsapp" ar="راسلينا على واتساب" en="Message us on WhatsApp" />
   <s k="cta.call" ar="اتصلي بنا" en="Call us" />
@@ -175,4 +175,5 @@
   <s k="footer.explore" ar="استكشفي" en="Explore" />
   <s k="footer.reach" ar="تواصلي معنا" en="Get in touch" />
   <s k="footer.rights" ar="جميع الحقوق محفوظة." en="All rights reserved." />
+  <s k="logo.sub" ar="للأفراح والمناسبات" en="Wedding Hall" />
 </strings>

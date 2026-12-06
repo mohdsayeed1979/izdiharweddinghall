@@ -468,6 +468,8 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 900px) {
   :root { --header-h: 70px; }
+  .site-header, .site-header.is-scrolled, .nav-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .site-header.is-scrolled, .nav-open .site-header { background: var(--night); }
   .site-nav {
     position: fixed; inset: 70px 0 0 0; flex-direction: column; gap: 0; padding: 2rem 1.5rem;
     background: var(--night); transform: translateY(-110%); visibility: hidden; transition: transform .45s var(--ease), visibility .45s;

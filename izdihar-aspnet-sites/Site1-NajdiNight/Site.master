@@ -9,7 +9,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
     <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&amp;family=Tajawal:wght@300;400;500;700&amp;family=Marcellus&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet" />
-    <link href="Content/css/site.css" rel="stylesheet" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F2E2A'/%3E%3Cpath d='M16 6l9 14H7z' fill='%23C08A5B'/%3E%3Cpath d='M16 13l4.5 7h-9z' fill='%230F2E2A'/%3E%3C/svg%3E" />
     <asp:Literal ID="ltlHead" runat="server" />
     <asp:ContentPlaceHolder ID="head" runat="server" />
@@ -91,6 +90,6 @@
 
     <a class="wa-float" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener" aria-label="<%: T("cta.whatsapp") %>"><%= Icon("whatsapp") %></a>
 
-    <script src="Content/js/site.js" defer></script>
+    <script src="<%: Asset("~/Content/js/site.js") %>" defer></script>
 </body>
 </html>

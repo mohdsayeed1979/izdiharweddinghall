@@ -313,6 +313,13 @@ Public Module SiteHelpers
         Return list
     End Function
 
+    ''' <summary>URL of a CSS/JS file with a version stamp, so browsers pick up changes immediately.</summary>
+    Public Function Asset(virtualPath As String) As String
+        Dim phys = HttpContext.Current.Server.MapPath(virtualPath)
+        Dim stamp = If(File.Exists(phys), File.GetLastWriteTimeUtc(phys).Ticks.ToString(CultureInfo.InvariantCulture), "0")
+        Return VirtualPathUtility.ToAbsolute(virtualPath) & "?v=" & stamp
+    End Function
+
     ''' <summary>A site image by virtual path, e.g. Img("~/Content/images/hero.webp").</summary>
     Public Function Img(virtualPath As String) As String
         Return VirtualPathUtility.ToAbsolute(virtualPath)
@@ -358,6 +365,7 @@ Public Module SiteHelpers
         Dim pageUrl = origin & req.Path
         Dim hero = origin & Img("~/Content/images/hero.webp")
         Dim sb As New StringBuilder()
+        sb.AppendLine("<link rel=""stylesheet"" href=""" & Enc(Asset("~/Content/css/site.css")) & """ />")
         sb.AppendLine("<link rel=""canonical"" href=""" & Enc(pageUrl & "?lang=" & Lang) & """ />")
         sb.AppendLine("<link rel=""alternate"" hreflang=""ar"" href=""" & Enc(pageUrl & "?lang=ar") & """ />")
         sb.AppendLine("<link rel=""alternate"" hreflang=""en"" href=""" & Enc(pageUrl & "?lang=en") & """ />")
