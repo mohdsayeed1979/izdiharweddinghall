@@ -4,6 +4,14 @@
     <%-- HERO: full-bleed photo (Content/images/hero.webp) --%>
     <section class="hero hero--home">
         <img class="hero__img" src="<%: Img("~/Content/images/hero.webp") %>" alt="<%: GalleryAt(1).Alt %>" fetchpriority="high" />
+        <%-- Background film (Content/video/). Replace the file to change it; the photo above shows until it loads. --%>
+        <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="<%: Img("~/Content/images/hero.webp") %>" aria-label="<%: T("video.label") %>">
+            <source src="<%: Img("~/Content/video/izdihar-hero.webm") %>" type="video/webm" />
+        </video>
+        <button type="button" class="video-toggle" id="heroVideoToggle" aria-label="<%: T("video.pause") %>" data-l-play="<%: T("video.play") %>" data-l-pause="<%: T("video.pause") %>">
+            <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" /><rect x="8.5" y="1" width="3.5" height="12" /></svg>
+            <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z" /></svg>
+        </button>
         <div class="hero__copy hero__copy--bottom">
             <h1 class="sr-only"><%: Venue.Name %></h1>
             <p class="hero__eyebrow"><%: T("hero.eyebrow") %></p>
@@ -21,25 +29,25 @@
             </header>
             <div class="pillars">
                 <article class="pillar reveal">
-                    <a href="Halls.aspx" class="pillar__img"><img src="<%: GalleryAt(0).Url %>" alt="<%: GalleryAt(0).Alt %>" loading="lazy" /></a>
+                    <a href="Events.aspx" class="pillar__img"><img src="<%: GalleryAt(7).Url %>" alt="<%: GalleryAt(7).Alt %>" loading="lazy" /></a>
                     <p class="eyebrow"><%: T("p1.eyebrow") %></p>
                     <h3 class="pillar__title"><%: T("p1.title") %></h3>
                     <p><%: T("p1.body") %></p>
+                    <a class="more" href="Events.aspx"><%: T("more") %></a>
+                </article>
+                <article class="pillar reveal">
+                    <a href="Halls.aspx" class="pillar__img"><img src="<%: GalleryAt(0).Url %>" alt="<%: GalleryAt(0).Alt %>" loading="lazy" /></a>
+                    <p class="eyebrow"><%: T("p2b.eyebrow") %></p>
+                    <h3 class="pillar__title"><%: T("p2b.title") %></h3>
+                    <p><%: T("p2b.body") %></p>
                     <a class="more" href="Halls.aspx"><%: T("more") %></a>
                 </article>
                 <article class="pillar reveal">
-                    <a href="Gallery.aspx" class="pillar__img"><img src="<%: GalleryAt(6).Url %>" alt="<%: GalleryAt(6).Alt %>" loading="lazy" /></a>
-                    <p class="eyebrow"><%: T("p2.eyebrow") %></p>
-                    <h3 class="pillar__title"><%: T("p2.title") %></h3>
-                    <p><%: T("p2.body") %></p>
-                    <a class="more" href="Gallery.aspx"><%: T("more") %></a>
-                </article>
-                <article class="pillar reveal">
-                    <a href="Services.aspx" class="pillar__img"><img src="<%: GalleryAt(5).Url %>" alt="<%: GalleryAt(5).Alt %>" loading="lazy" /></a>
+                    <a href="Dining.aspx" class="pillar__img"><img src="<%: Img("~/Content/stock/dinner.jpg") %>" alt="<%: T("d2.t") %>" loading="lazy" /></a>
                     <p class="eyebrow"><%: T("p3.eyebrow") %></p>
                     <h3 class="pillar__title"><%: T("p3.title") %></h3>
                     <p><%: T("p3.body") %></p>
-                    <a class="more" href="Services.aspx"><%: T("more") %></a>
+                    <a class="more" href="Dining.aspx"><%: T("more") %></a>
                 </article>
             </div>
         </div>
@@ -167,5 +175,17 @@
             </div>
         </div>
     </section>
+
+    <script>
+        (function () {
+            var v = document.getElementById("heroVideo"), b = document.getElementById("heroVideoToggle");
+            if (!v || !b) return;
+            if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); b.classList.add("is-paused"); }
+            b.addEventListener("click", function () {
+                if (v.paused) { v.play(); b.classList.remove("is-paused"); b.setAttribute("aria-label", b.getAttribute("data-l-pause")); }
+                else { v.pause(); b.classList.add("is-paused"); b.setAttribute("aria-label", b.getAttribute("data-l-play")); }
+            });
+        })();
+    </script>
 
 </asp:Content>

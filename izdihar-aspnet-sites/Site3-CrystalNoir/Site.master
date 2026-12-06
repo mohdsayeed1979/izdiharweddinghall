@@ -31,8 +31,8 @@
 
             <div class="hdr__actions">
                 <a class="hdr__lang" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>" aria-label="<%: T("lang.label") %>"><%: If(IsAr, "EN", "عربي") %></a>
-                <a class="pill hdr__pill" href="Halls.aspx"><%: T("nav.halls") %></a>
-                <a class="pill hdr__pill" href="Contact.aspx"><%: T("nav.book") %></a>
+                <a class="pill hdr__pill" href="Dining.aspx"><%: T("nav.explore.dining") %></a>
+                <a class="pill hdr__pill" href="Events.aspx"><%: T("nav.explore.events") %></a>
             </div>
         </div>
     </header>
@@ -43,6 +43,8 @@
             <nav class="menu__nav" aria-label="<%: T("nav.menu") %>">
                 <a class="<%= NavClass("Default.aspx") %>" href="Default.aspx"><%: T("nav.home") %></a>
                 <a class="<%= NavClass("About.aspx") %>" href="About.aspx"><%: T("nav.about") %></a>
+                <a class="<%= NavClass("Events.aspx") %>" href="Events.aspx"><%: T("nav.events") %></a>
+                <a class="<%= NavClass("Dining.aspx") %>" href="Dining.aspx"><%: T("nav.dining") %></a>
                 <a class="<%= NavClass("Halls.aspx") %>" href="Halls.aspx"><%: T("nav.halls") %></a>
                 <a class="<%= NavClass("Gallery.aspx") %>" href="Gallery.aspx"><%: T("nav.gallery") %></a>
                 <a class="<%= NavClass("Services.aspx") %>" href="Services.aspx"><%: T("nav.services") %></a>
@@ -83,11 +85,13 @@
             </div>
             <div class="ftr__grid">
                 <div class="ftr__links">
-                    <a href="About.aspx"><%: T("nav.about") %></a>
+                    <a href="Events.aspx"><%: T("nav.events") %></a>
+                    <a href="Dining.aspx"><%: T("nav.dining") %></a>
                     <a href="Halls.aspx"><%: T("nav.halls") %></a>
                     <a href="Gallery.aspx"><%: T("nav.gallery") %></a>
                 </div>
                 <div class="ftr__links">
+                    <a href="About.aspx"><%: T("nav.about") %></a>
                     <a href="Services.aspx"><%: T("nav.services") %></a>
                     <a href="Contact.aspx"><%: T("nav.contact") %></a>
                     <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>

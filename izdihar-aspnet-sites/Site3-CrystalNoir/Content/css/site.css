@@ -426,3 +426,52 @@ svg.i, .round svg, .btn svg, .arrows svg, .wa-float svg { fill: none; stroke: cu
 .hero__copy--bottom .hero__sub { font-size: clamp(1.25rem, 2.2vw, 1.9rem); max-width: 760px; margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .hero--home::after { background: linear-gradient(to top, rgba(10, 18, 32, .75), rgba(10, 18, 32, .05) 45%, rgba(10, 18, 32, .22)); }
+
+/* ---------- Dining & Events ---------- */
+.quote { font-family: var(--display); font-style: italic; font-size: clamp(1.3rem, 2vw, 1.6rem); color: var(--navy); margin-top: 1.8rem; }
+.lang-ar .quote { font-style: normal; font-size: clamp(1.15rem, 1.8vw, 1.4rem); }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.tile { position: relative; aspect-ratio: 5 / 4; overflow: hidden; background: var(--navy); color: #fff; }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease); }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10, 18, 32, .55), rgba(10, 18, 32, .18) 60%); transition: background .5s; }
+.tile:hover img { transform: scale(1.05); }
+.tile:hover::after { background: linear-gradient(to top, rgba(10, 18, 32, .72), rgba(10, 18, 32, .35)); }
+.tile__copy { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+.tile__title { font-family: var(--display); font-weight: 400; font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 1.05; text-transform: uppercase; letter-spacing: .03em; text-shadow: 0 2px 20px rgba(0, 0, 0, .3); }
+.lang-ar .tile__title { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.5; }
+.tile__text { max-width: 320px; margin-top: .8rem; font-size: .98rem; font-weight: 400; opacity: 0; transform: translateY(8px); transition: opacity .5s, transform .5s var(--ease); }
+.tile:hover .tile__text, .tile:focus-within .tile__text { opacity: 1; transform: none; }
+@media (hover: none) { .tile__text { opacity: 1; transform: none; } }
+.cards2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem 1.6rem; }
+.card2__img { display: block; overflow: hidden; aspect-ratio: 1 / 1; margin-bottom: 1.6rem; background: var(--cream-2); }
+.card2:nth-child(3) .card2__img, .card2:nth-child(4) .card2__img { aspect-ratio: 7 / 8; }
+.card2__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+.card2:hover .card2__img img { transform: scale(1.04); }
+.card2__title { font-family: var(--display); font-weight: 300; font-size: clamp(1.8rem, 2.6vw, 2.3rem); line-height: 1.15; margin-bottom: .6rem; }
+.lang-ar .card2__title { font-weight: 500; font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.6; }
+.card2 p { margin-bottom: 1rem; max-width: 520px; }
+.navy--venue .strip { margin-top: 1rem; }
+.navy--venue .strip__item { height: clamp(280px, 36vw, 480px); }
+.venue-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.8rem; }
+.venue-name { font-family: var(--display); font-weight: 300; font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.lang-ar .venue-name { font-weight: 500; }
+.arrows--light button { border-color: var(--line-light); color: var(--cream); }
+.arrows--light button:hover { background: var(--cream); color: var(--navy); }
+.source-note--light { color: rgba(255, 253, 240, .6); margin-top: 2rem; }
+
+/* Home video */
+.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.video-toggle { position: absolute; z-index: 2; inset-inline-start: clamp(1.2rem, 3vw, 2.5rem); bottom: 1.6rem; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .55); background: rgba(10, 18, 32, .25); color: #fff; }
+.video-toggle:hover { background: rgba(10, 18, 32, .55); }
+.video-toggle svg { width: 14px; height: 14px; fill: currentColor; }
+.video-toggle .i-play { display: none; }
+.video-toggle.is-paused .i-play { display: block; }
+.video-toggle.is-paused .i-pause { display: none; }
+
+@media (max-width: 720px) {
+  .tiles, .cards2 { grid-template-columns: 1fr; }
+  .cards2 { gap: 3rem; }
+  .card2__img, .card2:nth-child(3) .card2__img, .card2:nth-child(4) .card2__img { aspect-ratio: 4 / 3; }
+  .tile { aspect-ratio: 4 / 3; }
+  .venue-foot .arrows { display: none; }
+}

@@ -180,15 +180,15 @@
   <s k="nav.about" ar="من نحن" en="About us" />
   <s k="page.about" ar="من نحن" en="About us" />
   <s k="meta.about" ar="قاعة الازدهار للأفراح والمناسبات في الرياض، إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده (الموسى القابضة)." en="Izdihar Wedding Hall in Riyadh is owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co. (Almousa Holding)." />
-  <s k="p1.eyebrow" ar="القاعة" en="The hall" />
-  <s k="p1.title" ar="سقف من الكريستال لـ 350 ضيفة" en="A crystal ceiling for 350 guests" />
-  <s k="p1.body" ar="قاعة نسائية واسعة بجلسات على الجانبين وشاشات عرض، يعلوها سقف من خيوط الكريستال المتدلية." en="A spacious ladies' ballroom with lounge seating on both sides and display screens, under cascading crystal strands." />
+  <s k="p1.eyebrow" ar="المناسبات" en="Events" />
+  <s k="p1.title" ar="فن الأناقة في كل مناسبة" en="The art of timeless elegance" />
+  <s k="p1.body" ar="حفلات الزفاف والملكة والاستقبال في قاعة نسائية تتسع لـ 350 ضيفة." en="Weddings, milkahs and receptions in a ladies' hall for 350 guests." />
   <s k="p2.eyebrow" ar="الكوشة" en="The kosha" />
   <s k="p2.title" ar="كوشة وممشى لزفة العروس" en="A kosha stage and bridal walkway" />
   <s k="p2.body" ar="مسرح للكوشة وممشى لامع تدخل منه العروس، مع جناح خاص تستعد فيه قبل الزفة." en="A kosha stage and a gleaming walkway for the bride's entrance, with a private suite to get ready beforehand." />
-  <s k="p3.eyebrow" ar="الضيافة" en="Hospitality" />
-  <s k="p3.title" ar="ضيافتنا، أو ضيافة من اختيارك" en="Our catering, or your own" />
-  <s k="p3.body" ar="فريق ضيافة داخلي معتمد حلال، ولكِ الحرية في إحضار مزود الضيافة الذي تفضلينه." en="An in-house, halal-certified hospitality team, and you are free to bring the caterer you prefer." />
+  <s k="p3.eyebrow" ar="الضيافة" en="Dining" />
+  <s k="p3.title" ar="ضيافة بنكهة الأصالة" en="Hospitality rooted in tradition" />
+  <s k="p3.body" ar="فريق ضيافة داخلي معتمد حلال، ولكِ حرية إحضار مزود الضيافة الذي تفضلينه." en="An in-house, halal-certified hospitality team, and you are free to bring the caterer you prefer." />
   <s k="more" ar="اقرئي المزيد" en="Learn more" />
   <s k="promise.eyebrow" ar="وعدنا لكِ" en="Our promise" />
   <s k="promise.text" ar="أن تعيشي ليلتك مطمئنة، ونهتم نحن بالتفاصيل: من جناح العروس حتى وداع آخر ضيفة." en="That you spend your night at ease while we look after the details, from the bridal suite to the last guest's farewell." />
@@ -246,4 +246,51 @@
   <s k="footer.connect" ar="تواصلي معنا" en="Connect with us" />
   <s k="footer.cta" ar="هل حددتِ موعد الفرح؟" en="Have you set the date?" />
   <s k="footer.owner" ar="إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده" en="Owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co." />
+  <s k="nav.dining" ar="الضيافة" en="Dining" />
+  <s k="nav.events" ar="المناسبات" en="Events" />
+  <s k="nav.explore.dining" ar="اكتشفي الضيافة" en="Explore dining" />
+  <s k="nav.explore.events" ar="اكتشفي المناسبات" en="Explore events" />
+  <s k="page.dining" ar="الضيافة" en="Dining &amp; Hospitality" />
+  <s k="page.events" ar="المناسبات" en="Events" />
+  <s k="meta.dining" ar="الضيافة في قاعة الازدهار بالرياض: فريق ضيافة داخلي معتمد حلال، مع حرية إحضار مزود الضيافة الذي تختارينه." en="Dining at Izdihar Wedding Hall, Riyadh: an in-house, halal-certified hospitality team, and you are free to bring your own caterer." />
+  <s k="meta.events" ar="حفلات الزفاف والملكة والاستقبال في قاعة الازدهار النسائية بالرياض، لـ 350 ضيفة." en="Weddings, milkahs and receptions at Izdihar's ladies' hall in Riyadh, for up to 350 guests." />
+  <s k="dining.eyebrow" ar="ضيافة الازدهار" en="Hospitality at Izdihar" />
+  <s k="dining.title" ar="ضيافة تليق بضيوفك" en="Hospitality worthy of your guests" />
+  <s k="dining.body" ar="يخدم فريق الضيافة الداخلي في قاعة الازدهار ضيوفك طوال الحفل، وضيافتنا معتمدة حلال بالكامل. ولكِ أيضاً حرية إحضار مزود الضيافة الذي تختارينه، أما ضيوفك المقيمون فيجدون مطعماً داخل المبنى." en="Izdihar's in-house hospitality team looks after your guests throughout the evening, and everything we serve is halal-certified. You are also free to bring the caterer you prefer, and guests staying over have an on-site restaurant." />
+  <s k="dining.quote" ar="كل فنجان قهوة ترحيب، وكل مائدة حكاية." en="Every cup of coffee is a welcome. Every table tells a story." />
+  <s k="d1.t" ar="القهوة والتمر" en="Coffee &amp; dates" />
+  <s k="d1.d" ar="الترحيب السعودي الأصيل بضيوفك منذ لحظة وصولهم." en="The traditional Saudi welcome, from the moment guests arrive." />
+  <s k="d2.t" ar="مائدة العشاء" en="The dinner" />
+  <s k="d2.d" ar="تُخطَّط مع فريق الضيافة حسب عدد الضيوف وذوقك." en="Planned with our team around your guest count and taste." />
+  <s k="d3.t" ar="الحلويات" en="Sweets" />
+  <s k="d3.d" ar="طاولة حلويات تُنسَّق كما تحبين." en="A sweets table arranged the way you like it." />
+  <s k="d4.t" ar="ضيافتك الخاصة" en="Your own caterer" />
+  <s k="d4.d" ar="يُسمح بالتموين الخارجي، فاختاري من تثقين به." en="External catering is welcome, so choose whoever you trust." />
+  <s k="d5.t" ar="معتمد حلال" en="Halal certified" />
+  <s k="d5.d" ar="ضيافة معتمدة حلال بالكامل." en="Fully halal-certified hospitality." />
+  <s k="d6.t" ar="المطعم" en="The restaurant" />
+  <s k="d6.d" ar="مطعم داخل المبنى لضيوفك المقيمين." en="An on-site restaurant for guests staying over." />
+  <s k="dining.photos" ar="صور الطعام للإيحاء فقط." en="Food photographs are for illustration." />
+  <s k="dining.cta" ar="تحدثي مع فريق الضيافة" en="Talk to our hospitality team" />
+  <s k="events.eyebrow" ar="مناسبات الازدهار" en="Events at Izdihar" />
+  <s k="events.title" ar="نصنع ليالي لا تُنسى" en="Crafting nights to remember" />
+  <s k="events.body" ar="من الزفاف إلى الملكة والاستقبال، تتسع قاعة الازدهار النسائية لـ 350 ضيفة، مع جناح للعروس وكوشة وممشى للزفة، وفريق يهتم بكل تفصيل." en="From weddings to milkahs and receptions, Izdihar's ladies' hall welcomes up to 350 guests, with a bridal suite, a kosha stage, a bridal walkway and a team that minds every detail." />
+  <s k="events.plan" ar="خططي لمناسبتك القادمة معنا" en="Plan your next event with us" />
+  <s k="e1.t" ar="حفلات الزفاف" en="Weddings" />
+  <s k="e1.d" ar="ليلة العمر تحت سقف من الكريستال، من الزفة حتى وداع آخر ضيفة." en="The night of your life beneath a crystal ceiling, from your entrance to the last guest's farewell." />
+  <s k="e2.t" ar="الملكة والخطوبة" en="Milkah &amp; engagement" />
+  <s k="e2.d" ar="بداية الحكاية في أجواء عائلية دافئة وتنسيق يليق بها." en="Where the story begins, in a warm family setting styled to match." />
+  <s k="e3.t" ar="حفلات الاستقبال" en="Receptions" />
+  <s k="e3.d" ar="استقبلي أحبتك في قاعة تتسع لـ 350 ضيفة، مع مواقف وخدمة صف سيارات." en="Welcome your loved ones in a hall for 350 guests, with parking and valet service." />
+  <s k="e4.t" ar="مناسبات أخرى" en="Other celebrations" />
+  <s k="e4.d" ar="احتفالات عائلية ومناسبات تستحق الفرح، أخبرينا بفكرتك ونخطط معك." en="Family celebrations and other happy occasions. Tell us your idea and we will plan it with you." />
+  <s k="events.venue.title" ar="قاعتنا" en="Our hall" />
+  <s k="events.photos" ar="بعض الصور للإيحاء فقط، أما صور القاعة فهي من قاعة الازدهار." en="Some photographs are for illustration; all photos of the hall are of Izdihar itself." />
+  <s k="video.label" ar="فيديو قاعة الازدهار" en="Izdihar hall film" />
+  <s k="video.pause" ar="إيقاف الفيديو" en="Pause video" />
+  <s k="video.play" ar="تشغيل الفيديو" en="Play video" />
+  <s k="credits.title" ar="حقوق الصور" en="Photo credits" />
+  <s k="p2b.eyebrow" ar="القاعة" en="The hall" />
+  <s k="p2b.title" ar="سقف من الكريستال لـ 350 ضيفة" en="A crystal ceiling for 350 guests" />
+  <s k="p2b.body" ar="قاعة نسائية بجلسات على الجانبين، وكوشة وممشى لزفة العروس، تحت سقف من خيوط الكريستال." en="A ladies' ballroom with lounge seating, a kosha stage and bridal walkway, beneath cascading crystal strands." />
 </strings>

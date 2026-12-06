@@ -1,0 +1,70 @@
+Illustrative stock photos used on the Dining and Events pages (Site 3).
+They are NOT photos of Izdihar. Found via Openverse (openverse.org) and Wikimedia Commons. Replace any file with a real photo
+of the hall, keeping the same file name.
+
+sweets.jpg
+  Title: Free beautiful wedding cake image
+  Creator: unknown
+  Licence: CC0 1.0 (rawpixel)
+  Source: https://www.rawpixel.com/image/5923700/photo-image-aesthetic-flower-public-domain
+
+catering.jpg
+  Title: Appetizer Food
+  Creator: Matt Bango
+  Licence: CC0 1.0 (stocksnap)
+  Source: https://stocksnap.io/photo/appetizer-food-3DK61FKKYZ
+
+halal.jpg
+  Title: Person Food
+  Creator: Kristin Hardwick
+  Licence: CC0 1.0 (stocksnap)
+  Source: https://stocksnap.io/photo/person-food-QF93OQAR5C
+
+milkah.jpg
+  Title: Large engagement ring hand bride
+  Creator: unknown
+  Licence: CC0 1.0 (rawpixel)
+  Source: https://www.rawpixel.com/image/3283497/free-photo-image-ring-jewelry-diamond
+
+reception.jpg
+  Title: Free table setting image
+  Creator: unknown
+  Licence: CC0 1.0 (rawpixel)
+  Source: https://www.rawpixel.com/image/5923950/photo-image-flower-public-domain-celebration
+
+celebration.jpg
+  Title: Wedding Flowers
+  Creator: unknown
+  Licence: CC0 1.0 (rawpixel)
+  Source: https://www.rawpixel.com/image/5969215/wedding-flowers
+
+dining-hero.jpg (cropped)
+  Title: Kabsa 1.JPG
+  Creator: Miansari66
+  Licence: CC0 (Wikimedia Commons)
+  Source: https://commons.wikimedia.org/wiki/File:Kabsa_1.JPG
+
+dining-band.jpg
+  Title: Espeyran intérieur3 grand salon21.jpg
+  Creator: Finoskov
+  Licence: CC BY-SA 4.0 (Wikimedia Commons)
+  Source: https://commons.wikimedia.org/wiki/File:Espeyran_int%C3%A9rieur3_grand_salon21.jpg
+
+coffee.jpg
+  Title: פינג'אן סטודיו תיכון רוטברג.jpg
+  Creator: Itzhaki shasha
+  Licence: CC BY-SA 4.0 (Wikimedia Commons)
+  Source: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%99%D7%A0%D7%92%27%D7%90%D7%9F_%D7%A1%D7%98%D7%95%D7%93%D7%99%D7%95_%D7%AA%D7%99%D7%9B%D7%95%D7%9F_%D7%A8%D7%95%D7%98%D7%91%D7%A8%D7%92.jpg
+
+dinner.jpg
+  Title: Kabsa Iraqi preparing.jpg
+  Creator: Smr iron
+  Licence: CC BY-SA 4.0 (Wikimedia Commons)
+  Source: https://commons.wikimedia.org/wiki/File:Kabsa_Iraqi_preparing.jpg
+
+restaurant.jpg
+  Title: Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg
+  Creator: Basile Morin
+  Licence: CC BY-SA 4.0 (Wikimedia Commons)
+  Source: https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
+
