@@ -30,6 +30,25 @@ Research, palettes and sources: see [RESEARCH-AND-DIRECTIONS.md](RESEARCH-AND-DI
 
 Each site is independent, so open them one at a time (or in three Visual Studio windows).
 
+## Open all three sites from other devices on the network
+
+The `lan` folder runs all three sites together on IIS Express, reachable from phones and PCs on the
+same network (no Visual Studio needed):
+
+| Site | Port | Address (PC IP 192.168.1.14) |
+|------|------|------------------------------|
+| Najdi Night | 52341 | http://192.168.1.14:52341/ |
+| Taif Rose | 52342 | http://192.168.1.14:52342/ |
+| Crystal Noir | 52343 | http://192.168.1.14:52343/ |
+
+1. **Once only:** double-click `lan\1-Setup-LAN-once.cmd` and click **Yes** on the admin prompt.
+   It reserves the three URLs (`netsh http add urlacl`) and opens TCP 52341-52343 in Windows Firewall
+   for Domain and Private networks.
+2. **Every time:** double-click `lan\2-Start-Sites.cmd`. It prints the addresses for this PC's current IP.
+3. To stop: `lan\3-Stop-Sites.cmd`.
+
+If the PC's IP changes, the start script shows the new addresses automatically.
+
 ## Adding or changing content (no code needed)
 
 All content is in each site's `App_Data` folder and `Content` folder. Changes appear on the next page
