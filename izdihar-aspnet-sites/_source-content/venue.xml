@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Izdihar Wedding Hall - verified venue content shared by all three sites.
+  Source: data/izdihar.json and FACT_CHECK.md in the original project
+  (ZafafWorld listing, inspected 2026-09-21). Do not add unverified facts.
+-->
+<venue>
+  <name ar="قاعة الازدهار للأفراح والمناسبات" en="Izdihar Wedding Hall" />
+  <shortName ar="الازدهار" en="Izdihar" />
+  <city ar="الرياض، المملكة العربية السعودية" en="Riyadh, Saudi Arabia" />
+  <contact phone="+966562291852" phoneDisplay="+966 56 229 1852"
+           whatsapp="966562291852" email="holidayinnriyadh@gmail.com"
+           mapUrl="https://maps.app.goo.gl/NJVoYVAhLkmRtPAz9" />
+  <pricing startingPriceSAR="350" depositPercent="25" />
+  <capacity womenHall="350" />
+  <features>
+    <feature key="bridalSuite" ar="جناح العروس" en="Bridal suite" />
+    <feature key="inHouseCatering" ar="ضيافة وتموين داخلي" en="In-house catering" />
+    <feature key="externalCatering" ar="يسمح بالتموين الخارجي" en="External catering allowed" />
+    <feature key="halal" ar="معتمد حلال" en="Halal certified" />
+    <feature key="prayerRoom" ar="مصلى" en="Prayer room" />
+    <feature key="valet" ar="خدمة صف السيارات" en="Valet parking" />
+    <feature key="privateParking" ar="مواقف خاصة" en="Private parking" />
+    <feature key="airportShuttle" ar="نقل من وإلى المطار" en="Airport shuttle" />
+    <feature key="concierge" ar="خدمة الكونسيرج" en="Concierge service" />
+    <feature key="rooms" ar="غرف إقامة للضيوف" en="Guest room accommodation" />
+    <feature key="restaurant" ar="مطعم داخل الفندق" en="On-site restaurant" />
+    <feature key="fitness" ar="مركز لياقة بدنية" en="Fitness center" />
+  </features>
+</venue>
