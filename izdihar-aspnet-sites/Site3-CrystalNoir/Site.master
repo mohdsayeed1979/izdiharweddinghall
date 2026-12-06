@@ -5,54 +5,54 @@
     <meta charset="utf-8" />
     <script>document.documentElement.className += " js";</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0B0C10" />
+    <meta name="theme-color" content="#152740" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0C10'/%3E%3Cpath d='M16 5l6 11-6 11-6-11z' fill='none' stroke='%239FC3D9' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&amp;family=Jost:wght@300;400;500&amp;family=Noto+Naskh+Arabic:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23152740'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='17' fill='%23C49B49'%3EI%3C/text%3E%3C/svg%3E" />
     <asp:Literal ID="ltlHead" runat="server" />
     <asp:ContentPlaceHolder ID="head" runat="server" />
 </head>
-<body class="theme-crystal lang-<%= Lang %>" data-l-close="<%: T("gallery.close") %>" data-l-prev="<%: T("gallery.prev") %>" data-l-next="<%: T("gallery.next") %>">
+<body class="lang-<%= Lang %>" data-l-close="<%: T("gallery.close") %>" data-l-prev="<%: T("gallery.prev") %>" data-l-next="<%: T("gallery.next") %>">
     <a class="skip-link" href="#main"><%: T("skip") %></a>
 
-    <header class="bar" data-header>
-        <div class="bar__inner">
-            <a class="wordmark" href="Default.aspx" aria-label="<%: Venue.Name %>">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l6 10-6 10-6-10z" fill="none" stroke="currentColor" stroke-width="1.2" /><path d="M6 12h12" stroke="currentColor" stroke-width="1.2" /></svg>
-                <span class="wordmark__en">IZDIHAR</span>
-                <span class="wordmark__ar">الازدهار</span>
+    <header class="hdr" data-header>
+        <div class="hdr__inner">
+            <button type="button" class="hdr__menu" data-nav-toggle aria-expanded="false" aria-controls="menu">
+                <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="hdr__menu-open"><%: T("nav.menu") %></span>
+                <span class="hdr__menu-close"><%: T("nav.close") %></span>
+            </button>
+
+            <a class="logo" href="Default.aspx" aria-label="<%: Venue.Name %>">
+                <span class="logo__name"><%: If(IsAr, "الازدهار", "IZDIHAR") %></span>
+                <span class="logo__sub"><%: T("logo.sub") %></span>
             </a>
-            <nav class="bar__nav" aria-label="<%: T("nav.menu") %>">
-                <a class="<%= NavClass("Halls.aspx") %>" href="Halls.aspx"><%: T("nav.halls") %></a>
-                <a class="<%= NavClass("Gallery.aspx") %>" href="Gallery.aspx"><%: T("nav.gallery") %></a>
-                <a class="<%= NavClass("Services.aspx") %>" href="Services.aspx"><%: T("nav.services") %></a>
-            </nav>
-            <div class="bar__actions">
-                <a class="bar__lang" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>" aria-label="<%: T("lang.label") %>"><%: If(IsAr, "EN", "ع") %></a>
-                <a class="btn btn--ice btn--sm bar__book" href="Contact.aspx"><%: T("nav.book") %></a>
-                <button type="button" class="menu-btn" data-nav-toggle aria-expanded="false" aria-controls="overlay">
-                    <span class="menu-btn__label"><%: T("nav.menu") %></span>
-                    <span class="menu-btn__lines"><i></i><i></i></span>
-                </button>
+
+            <div class="hdr__actions">
+                <a class="hdr__lang" href="<%: SwitchLangUrl() %>" hreflang="<%= OtherLang %>" lang="<%= OtherLang %>" aria-label="<%: T("lang.label") %>"><%: If(IsAr, "EN", "عربي") %></a>
+                <a class="pill hdr__pill" href="Halls.aspx"><%: T("nav.halls") %></a>
+                <a class="pill hdr__pill" href="Contact.aspx"><%: T("nav.book") %></a>
             </div>
         </div>
     </header>
 
-    <%-- Full-screen menu (all screen sizes) --%>
-    <div class="overlay" id="overlay" data-nav>
-        <div class="overlay__grid">
-            <nav class="overlay__nav" aria-label="<%: T("nav.menu") %>">
-                <a href="Default.aspx"><span>01</span><%: T("nav.home") %></a>
-                <a href="Halls.aspx"><span>02</span><%: T("nav.halls") %></a>
-                <a href="Gallery.aspx"><span>03</span><%: T("nav.gallery") %></a>
-                <a href="Services.aspx"><span>04</span><%: T("nav.services") %></a>
-                <a href="Contact.aspx"><span>05</span><%: T("nav.contact") %></a>
+    <%-- Full-screen menu --%>
+    <div class="menu" id="menu" data-nav>
+        <div class="menu__inner">
+            <nav class="menu__nav" aria-label="<%: T("nav.menu") %>">
+                <a class="<%= NavClass("Default.aspx") %>" href="Default.aspx"><%: T("nav.home") %></a>
+                <a class="<%= NavClass("About.aspx") %>" href="About.aspx"><%: T("nav.about") %></a>
+                <a class="<%= NavClass("Halls.aspx") %>" href="Halls.aspx"><%: T("nav.halls") %></a>
+                <a class="<%= NavClass("Gallery.aspx") %>" href="Gallery.aspx"><%: T("nav.gallery") %></a>
+                <a class="<%= NavClass("Services.aspx") %>" href="Services.aspx"><%: T("nav.services") %></a>
+                <a class="<%= NavClass("Contact.aspx") %>" href="Contact.aspx"><%: T("nav.contact") %></a>
             </nav>
-            <div class="overlay__side">
-                <img src="<%: GalleryAt(0).Url %>" alt="" loading="lazy" />
-                <div class="overlay__contact">
+            <div class="menu__aside">
+                <img src="<%: GalleryAt(7).Url %>" alt="" loading="lazy" />
+                <div class="menu__contact">
                     <a href="<%: TelUrl() %>" dir="ltr"><%: Venue.PhoneDisplay %></a>
+                    <a href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%: T("contact.whatsapp") %></a>
                     <a href="<%: MailUrl() %>"><%: Venue.Email %></a>
                     <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
                 </div>
@@ -66,31 +66,43 @@
         </main>
     </form>
 
-    <footer class="foot">
-        <div class="container foot__grid">
-            <div>
-                <p class="foot__lead"><%: T("footer.tagline") %></p>
-                <a class="btn btn--ice" href="Contact.aspx"><%: T("nav.book") %></a>
+    <footer class="ftr">
+        <div class="wrap">
+            <div class="ftr__top">
+                <a class="logo logo--gold" href="Default.aspx">
+                    <span class="logo__name"><%: If(IsAr, "الازدهار", "IZDIHAR") %></span>
+                    <span class="logo__sub"><%: T("logo.sub") %></span>
+                </a>
+                <div class="ftr__connect">
+                    <span><%: T("footer.connect") %></span>
+                    <a class="round" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener" aria-label="<%: T("contact.whatsapp") %>"><%= Icon("whatsapp") %></a>
+                    <a class="round" href="<%: TelUrl() %>" aria-label="<%: T("contact.phone") %>"><%= Icon("phone") %></a>
+                    <a class="round" href="<%: MailUrl() %>" aria-label="<%: T("contact.email") %>"><%= Icon("mail") %></a>
+                    <a class="round" href="<%: Venue.MapUrl %>" target="_blank" rel="noopener" aria-label="<%: T("contact.map") %>"><%= Icon("pin") %></a>
+                </div>
             </div>
-            <div class="foot__col">
-                <h2><%: T("footer.explore") %></h2>
-                <a href="Halls.aspx"><%: T("nav.halls") %></a>
-                <a href="Gallery.aspx"><%: T("nav.gallery") %></a>
-                <a href="Services.aspx"><%: T("nav.services") %></a>
-                <a href="Contact.aspx"><%: T("nav.contact") %></a>
+            <div class="ftr__grid">
+                <div class="ftr__links">
+                    <a href="About.aspx"><%: T("nav.about") %></a>
+                    <a href="Halls.aspx"><%: T("nav.halls") %></a>
+                    <a href="Gallery.aspx"><%: T("nav.gallery") %></a>
+                </div>
+                <div class="ftr__links">
+                    <a href="Services.aspx"><%: T("nav.services") %></a>
+                    <a href="Contact.aspx"><%: T("nav.contact") %></a>
+                    <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+                </div>
+                <div class="ftr__links">
+                    <a href="<%: TelUrl() %>" dir="ltr"><%: Venue.PhoneDisplay %></a>
+                    <a href="<%: MailUrl() %>"><%: Venue.Email %></a>
+                    <a href="<%: Venue.MapUrl %>" target="_blank" rel="noopener"><%: Venue.City %></a>
+                </div>
+                <div class="ftr__cta">
+                    <p><%: T("footer.cta") %></p>
+                    <a class="btn btn--gold" href="Contact.aspx"><%: T("nav.book") %></a>
+                </div>
             </div>
-            <div class="foot__col">
-                <h2><%: T("footer.reach") %></h2>
-                <a href="<%: TelUrl() %>" dir="ltr"><%: Venue.PhoneDisplay %></a>
-                <a href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%: T("contact.whatsapp") %></a>
-                <a href="<%: MailUrl() %>"><%: Venue.Email %></a>
-                <a href="<%: Venue.MapUrl %>" target="_blank" rel="noopener"><%: T("contact.map") %></a>
-            </div>
-        </div>
-        <p class="foot__giant" aria-hidden="true">IZDIHAR</p>
-        <div class="container foot__bottom">
-            <span>&copy; <span data-year></span> <%: Venue.Name %> — <%: Venue.City %></span>
-            <a href="<%: SwitchLangUrl() %>" lang="<%= OtherLang %>"><%: OtherLangLabel %></a>
+            <p class="ftr__copy"><span data-year></span> &copy; <%: Venue.Name %>. <%: T("footer.owner") %>. <%: T("footer.rights") %></p>
         </div>
     </footer>
 

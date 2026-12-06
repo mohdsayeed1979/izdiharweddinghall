@@ -1,100 +1,124 @@
 ﻿<%@ Page Language="VB" MasterPageFile="~/Site.master" AutoEventWireup="false" CodeFile="Default.aspx.vb" Inherits="_Default" %>
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
 
-    <%-- HERO: full-screen, centred thin type, twinkling sparkles --%>
-    <section class="hero">
-        <div class="hero__bg" style="background-image:url('<%: Img("~/Content/images/hero.webp") %>')" role="img" aria-label="<%: GalleryAt(0).Alt %>"></div>
-        <div class="hero__veil"></div>
-        <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="hero__content">
-            <p class="label"><%: T("hero.eyebrow") %></p>
-            <h1 class="hero__title"><span><%: T("hero.title") %></span> <em><%: T("hero.title2") %></em></h1>
-            <p class="hero__lead"><%: T("hero.lead") %></p>
-            <div class="btn-row btn-row--center">
-                <a class="btn btn--ice" href="Contact.aspx"><%: T("hero.cta") %></a>
-                <a class="btn btn--glass" href="Gallery.aspx"><%: T("gallery.viewall") %></a>
-            </div>
-        </div>
-        <span class="hero__scroll" aria-hidden="true"></span>
-    </section>
-
-    <%-- STATS: glass panel --%>
-    <section class="stats">
-        <div class="container">
-            <div class="stats__panel reveal">
-                <div class="stat"><span class="stat__num"><%: Num(Venue.WomenHallCapacity) %></span><span class="stat__label"><%: T("facts.capacity") %></span></div>
-                <div class="stat"><span class="stat__num"><%: Num(Venue.StartingPrice) %><sup><%: T("sar") %></sup></span><span class="stat__label"><%: T("facts.price") %></span></div>
-                <div class="stat"><span class="stat__num"><%: Venue.DepositPercent %><sup>%</sup></span><span class="stat__label"><%: T("facts.deposit") %></span></div>
-                <div class="stat"><span class="stat__num"><%: Venue.Features.Count %></span><span class="stat__label"><%: T("nav.services") %></span></div>
-            </div>
+    <%-- HERO: full-bleed photo (Content/images/hero.webp) --%>
+    <section class="hero hero--home">
+        <img class="hero__img" src="<%: Img("~/Content/images/hero.webp") %>" alt="<%: GalleryAt(1).Alt %>" fetchpriority="high" />
+        <div class="hero__copy hero__copy--bottom">
+            <h1 class="sr-only"><%: Venue.Name %></h1>
+            <p class="hero__eyebrow"><%: T("hero.eyebrow") %></p>
+            <p class="hero__sub"><%: T("hero.lead") %></p>
         </div>
     </section>
 
-    <%-- INTRO: split screen --%>
-    <section class="section intro">
-        <div class="container intro__grid">
-            <div class="intro__copy reveal">
-                <p class="label"><%: T("intro.eyebrow") %></p>
-                <h2 class="h2"><%: T("intro.title") %></h2>
-                <p class="lead"><%: T("intro.body") %></p>
-                <p class="muted"><%: T("intro.body2") %></p>
-                <a class="link-line" href="Halls.aspx"><%: T("intro.more") %> <%= Icon("arrow") %></a>
-            </div>
-            <div class="intro__media reveal">
-                <figure class="glow-frame"><img src="<%: GalleryAt(1).Url %>" alt="<%: GalleryAt(1).Alt %>" loading="lazy" /></figure>
-                <figure class="glow-frame glow-frame--small"><img src="<%: GalleryAt(6).Url %>" alt="<%: GalleryAt(6).Alt %>" loading="lazy" /></figure>
+    <%-- INTRO + THREE PILLARS --%>
+    <section class="sec">
+        <div class="wrap">
+            <header class="center reveal">
+                <h2 class="display"><%: T("intro.title") %></h2>
+                <p class="display display--sub"><%: T("intro.title2") %></p>
+                <span class="rule"></span>
+            </header>
+            <div class="pillars">
+                <article class="pillar reveal">
+                    <a href="Halls.aspx" class="pillar__img"><img src="<%: GalleryAt(0).Url %>" alt="<%: GalleryAt(0).Alt %>" loading="lazy" /></a>
+                    <p class="eyebrow"><%: T("p1.eyebrow") %></p>
+                    <h3 class="pillar__title"><%: T("p1.title") %></h3>
+                    <p><%: T("p1.body") %></p>
+                    <a class="more" href="Halls.aspx"><%: T("more") %></a>
+                </article>
+                <article class="pillar reveal">
+                    <a href="Gallery.aspx" class="pillar__img"><img src="<%: GalleryAt(6).Url %>" alt="<%: GalleryAt(6).Alt %>" loading="lazy" /></a>
+                    <p class="eyebrow"><%: T("p2.eyebrow") %></p>
+                    <h3 class="pillar__title"><%: T("p2.title") %></h3>
+                    <p><%: T("p2.body") %></p>
+                    <a class="more" href="Gallery.aspx"><%: T("more") %></a>
+                </article>
+                <article class="pillar reveal">
+                    <a href="Services.aspx" class="pillar__img"><img src="<%: GalleryAt(5).Url %>" alt="<%: GalleryAt(5).Alt %>" loading="lazy" /></a>
+                    <p class="eyebrow"><%: T("p3.eyebrow") %></p>
+                    <h3 class="pillar__title"><%: T("p3.title") %></h3>
+                    <p><%: T("p3.body") %></p>
+                    <a class="more" href="Services.aspx"><%: T("more") %></a>
+                </article>
             </div>
         </div>
     </section>
 
-    <%-- GALLERY STRIP: horizontal scroll --%>
-    <section class="section section--tight strip-section" data-strip-wrap>
-        <div class="container strip-head">
-            <div>
-                <p class="label"><%: T("gallery.eyebrow") %></p>
-                <h2 class="h2"><%: T("gallery.title") %></h2>
-            </div>
-            <div class="strip-nav">
-                <button type="button" class="round-btn" data-strip-prev aria-label="<%: T("gallery.prev") %>"><%= Icon("chevron") %></button>
-                <button type="button" class="round-btn round-btn--next" data-strip-next aria-label="<%: T("gallery.next") %>"><%= Icon("chevron") %></button>
+    <%-- PROMISE: photo band --%>
+    <section class="band">
+        <img class="band__img" src="<%: GalleryAt(2).Url %>" alt="" loading="lazy" />
+        <div class="wrap wrap--narrow band__copy reveal">
+            <p class="eyebrow eyebrow--light"><%: T("promise.eyebrow") %></p>
+            <p class="band__text"><%: T("promise.text") %></p>
+        </div>
+    </section>
+
+    <%-- FEATURED HALL (from App_Data/halls.xml) --%>
+    <asp:Repeater runat="server" ItemType="HallItem" DataSource="<%# New List(Of HallItem) From {FeaturedHall()} %>">
+        <ItemTemplate>
+            <section class="sec">
+                <div class="wrap split">
+                    <a class="split__img reveal" href="Halls.aspx#<%#: Item.Id %>"><img src="<%#: Item.Cover.Url %>" alt="<%#: Item.Cover.Alt %>" loading="lazy" /></a>
+                    <div class="split__copy reveal">
+                        <p class="eyebrow"><%: T("hall.eyebrow") %> · <%#: Item.Section %></p>
+                        <h2 class="display display--left"><%#: Item.Name %></h2>
+                        <span class="rule rule--start"></span>
+                        <p class="lead"><%#: Item.Description %></p>
+                        <dl class="facts">
+                            <div><dt><%: T("hall.capacity.label") %></dt><dd><%#: Num(Item.Capacity) %> <small><%: T("hall.capacity") %></small></dd></div>
+                            <div><dt><%: T("facts.from") %></dt><dd><%: Num(Venue.StartingPrice) %> <small><%: T("facts.price.short") %></small></dd></div>
+                            <div><dt><%: T("pricing.deposit") %></dt><dd><%: Venue.DepositPercent %>%</dd></div>
+                        </dl>
+                        <div class="btns">
+                            <a class="btn btn--gold" href="Contact.aspx?hall=<%#: Item.Id %>"><%: T("hall.cta") %></a>
+                            <a class="btn btn--line" href="Halls.aspx#<%#: Item.Id %>"><%: T("hall.view") %></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </ItemTemplate>
+    </asp:Repeater>
+
+    <%-- PHOTO STRIP --%>
+    <section class="sec sec--flush" data-strip-wrap>
+        <div class="wrap strip-head">
+            <h2 class="display display--left"><%: T("strip.title") %></h2>
+            <div class="arrows">
+                <button type="button" data-strip-prev aria-label="<%: T("gallery.prev") %>"><%= Icon("arrow") %></button>
+                <button type="button" data-strip-next aria-label="<%: T("gallery.next") %>"><%= Icon("arrow") %></button>
             </div>
         </div>
         <div class="strip" data-strip>
             <asp:Repeater runat="server" ItemType="ImageItem" DataSource="<%# Gallery() %>">
                 <ItemTemplate>
-                    <a class="strip__item sheen" href="<%#: Item.Url %>" data-lightbox="home" data-alt="<%#: Item.Alt %>" data-caption="<%#: Item.Caption %>">
+                    <a class="strip__item" href="<%#: Item.Url %>" data-lightbox="home" data-alt="<%#: Item.Alt %>" data-caption="<%#: Item.Caption %>">
                         <img src="<%#: Item.Url %>" alt="<%#: Item.Alt %>" loading="lazy" />
-                        <span class="strip__cap"><span><%# (Container.ItemIndex + 1).ToString("00") %></span> <%#: Item.Caption %></span>
                     </a>
                 </ItemTemplate>
             </asp:Repeater>
         </div>
+        <div class="wrap center strip-foot"><a class="more" href="Gallery.aspx"><%: T("gallery.viewall") %></a></div>
     </section>
 
-    <%-- SERVICES: bento grid --%>
-    <section class="section">
-        <div class="container">
-            <header class="head-row reveal">
-                <div>
-                    <p class="label"><%: T("features.eyebrow") %></p>
-                    <h2 class="h2"><%: T("features.title") %></h2>
-                </div>
-                <p class="muted head-row__lead"><%: T("features.lead") %></p>
+    <%-- SERVICES: quiet text columns (App_Data/venue.xml) --%>
+    <section class="sec sec--tint">
+        <div class="wrap">
+            <header class="center reveal">
+                <h2 class="display"><%: T("svc.title") %></h2>
+                <span class="rule"></span>
+                <p class="center-lead"><%: T("svc.lead") %></p>
             </header>
-            <div class="bento">
-                <a class="bento__hero sheen reveal" href="Halls.aspx" style="background-image:url('<%: GalleryAt(7).Url %>')">
-                    <span class="bento__hero-copy">
-                        <span class="label"><%: FeaturedHall().Section %></span>
-                        <strong><%: FeaturedHall().Name %></strong>
-                        <span><%: Num(FeaturedHall().Capacity) %> <%: T("hall.capacity") %> <%= Icon("arrow") %></span>
-                    </span>
-                </a>
-                <asp:Repeater runat="server" ItemType="FeatureItem" DataSource="<%# Venue.Features %>">
+            <div class="svc">
+                <asp:Repeater runat="server" ItemType="System.String" DataSource='<%# New String() {"celebration", "comfort", "stay"} %>'>
                     <ItemTemplate>
-                        <div class="glass-card reveal">
-                            <span class="glass-card__icon"><%# Icon(Item.Key) %></span>
-                            <h3><%#: Item.Text %></h3>
-                            <p><%#: Item.Detail %></p>
+                        <div class="svc__col reveal">
+                            <p class="eyebrow"><%#: T("group." & Item) %></p>
+                            <ul>
+                                <asp:Repeater runat="server" ItemType="FeatureItem" DataSource="<%# FeaturesIn(Item) %>">
+                                    <ItemTemplate><li><strong><%#: Item.Text %></strong><span><%#: Item.Detail %></span></li></ItemTemplate>
+                                </asp:Repeater>
+                            </ul>
                         </div>
                     </ItemTemplate>
                 </asp:Repeater>
@@ -102,33 +126,44 @@
         </div>
     </section>
 
-    <%-- JOURNEY: vertical glowing timeline --%>
-    <section class="section section--graphite">
-        <div class="container timeline-wrap">
-            <header class="reveal">
-                <p class="label"><%: T("journey.eyebrow") %></p>
-                <h2 class="h2"><%: T("journey.title") %></h2>
-                <a class="btn btn--ice" href="Contact.aspx"><%: T("hero.cta") %></a>
-            </header>
-            <ol class="timeline">
-                <li class="reveal"><span class="timeline__dot" aria-hidden="true"></span><h3><%: T("journey.1.t") %></h3><p><%: T("journey.1.d") %></p></li>
-                <li class="reveal"><span class="timeline__dot" aria-hidden="true"></span><h3><%: T("journey.2.t") %></h3><p><%: T("journey.2.d") %></p></li>
-                <li class="reveal"><span class="timeline__dot" aria-hidden="true"></span><h3><%: T("journey.3.t") %></h3><p><%: T("journey.3.d") %></p></li>
-                <li class="reveal"><span class="timeline__dot" aria-hidden="true"></span><h3><%: T("journey.4.t") %></h3><p><%: T("journey.4.d") %></p></li>
-            </ol>
+    <%-- OWNER --%>
+    <section class="navy">
+        <div class="wrap wrap--narrow center reveal">
+            <p class="eyebrow"><%: T("owner.eyebrow") %></p>
+            <p class="navy__text"><%: T("owner.teaser") %></p>
+            <span class="rule"></span>
+            <a class="more more--light" href="About.aspx"><%: T("owner.more") %></a>
         </div>
     </section>
 
-    <%-- CTA --%>
-    <section class="cta">
-        <div class="cta__bg" style="background-image:url('<%: GalleryAt(2).Url %>')" aria-hidden="true"></div>
-        <div class="container cta__inner reveal">
-            <p class="label"><%: T("cta.eyebrow") %></p>
-            <h2 class="cta__title"><%: T("cta.title") %></h2>
-            <p class="muted"><%: T("cta.lead") %></p>
-            <div class="btn-row btn-row--center">
-                <a class="btn btn--ice" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%= Icon("whatsapp") %> <%: T("cta.whatsapp") %></a>
-                <a class="btn btn--glass" href="<%: TelUrl() %>"><%= Icon("phone") %> <%: T("cta.call") %></a>
+    <%-- CTA BAND --%>
+    <section class="band band--cta">
+        <img class="band__img" src="<%: GalleryAt(4).Url %>" alt="" loading="lazy" />
+        <div class="wrap band__copy reveal">
+            <h2 class="band__title"><%: T("cta.title") %></h2>
+            <div class="btns btns--center">
+                <a class="btn btn--gold" href="Contact.aspx"><%: T("cta.enquire") %></a>
+                <a class="btn btn--navy" href="<%: TelUrl() %>"><%: T("cta.callme") %></a>
+            </div>
+        </div>
+    </section>
+
+    <%-- FAQ --%>
+    <section class="sec">
+        <div class="wrap wrap--narrow">
+            <header class="center reveal">
+                <h2 class="display"><%: T("faq.title") %></h2>
+                <span class="rule"></span>
+            </header>
+            <div class="faq">
+                <asp:Repeater runat="server" ItemType="System.Int32" DataSource='<%# Enumerable.Range(1, 8) %>'>
+                    <ItemTemplate>
+                        <details <%# If(Item = 1, "open", "") %>>
+                            <summary><%#: T("faq." & Item & ".q") %></summary>
+                            <p><%#: T("faq." & Item & ".a") %></p>
+                        </details>
+                    </ItemTemplate>
+                </asp:Repeater>
             </div>
         </div>
     </section>

@@ -30,10 +30,10 @@
   <s k="meta.contact" ar="احجزي موعدك في قاعة الازدهار بالرياض. تواصلي معنا عبر واتساب أو الهاتف أو نموذج الحجز." en="Book your date at Izdihar Wedding Hall, Riyadh, by WhatsApp, phone or our enquiry form." />
 
   <!-- Hero -->
-  <s k="hero.eyebrow" ar="الرياض · قاعة أفراح نسائية" en="Riyadh · Ladies' wedding hall" />
-  <s k="hero.title" ar="ليلة بلون" en="A night in" />
-  <s k="hero.title2" ar="الكريستال" en="crystal" />
-  <s k="hero.lead" ar="تحت سقف من خيوط الكريستال المتدلية، تتألق قاعة الازدهار لـ 350 ضيفة في ليلة بريقها لا يُنسى." en="Beneath a ceiling of cascading crystal strands, Izdihar shines for 350 guests on a night of unforgettable brilliance." />
+  <s k="hero.eyebrow" ar="قاعة أفراح نسائية · الرياض" en="Ladies' wedding hall · Riyadh" />
+  <s k="hero.title" ar="الازدهار" en="Izdihar" />
+  <s k="hero.title2" ar="للأفراح والمناسبات" en="Wedding Hall" />
+  <s k="hero.lead" ar="قاعة نسائية تتسع لـ 350 ضيفة، تحت سقف من خيوط الكريستال." en="A ladies' hall for 350 guests, beneath a ceiling of crystal strands." />
   <s k="hero.cta" ar="احجزي موعدك" en="Book your date" />
   <s k="hero.cta2" ar="شاهدي القاعة" en="See the hall" />
   <s k="hero.scroll" ar="اكتشفي المزيد" en="Discover more" />
@@ -49,7 +49,7 @@
 
   <!-- Intro -->
   <s k="intro.eyebrow" ar="أهلاً بكِ في الازدهار" en="Welcome to Izdihar" />
-  <s k="intro.title" ar="بريق يليق بكِ" en="Brilliance, made for you" />
+  <s k="intro.title" ar="أفراح، ملكات ومناسبات" en="Weddings, milkahs &amp; celebrations" />
   <s k="intro.body" ar="في قلب الرياض، صُممت قاعة الازدهار لتحتضن أجمل لحظاتك. قاعة نسائية تتسع لـ 350 ضيفة، يعلوها سقف من خيوط الكريستال المتلألئة، وتتوسطها كوشة من الورد وممشى لامع لزفتك." en="In the heart of Riyadh, Izdihar was created to hold your most precious moments: a ladies' hall for 350 guests beneath a shimmering crystal ceiling, with a kosha of flowers and a gleaming walkway for your entrance." />
   <s k="intro.body2" ar="ومن جناح العروس إلى خدمة صف السيارات والإقامة لضيوفك، نهتم بكل تفصيل لتعيشي ليلتك بكل طمأنينة." en="From the bridal suite to valet parking and rooms for your guests, every detail is looked after so you can simply live your night." />
   <s k="intro.more" ar="اكتشفي القاعة" en="Explore the hall" />
@@ -123,7 +123,7 @@
 
   <!-- Call to action -->
   <s k="cta.eyebrow" ar="ليلتك تبدأ هنا" en="Your night begins here" />
-  <s k="cta.title" ar="احجزي ليلتكِ المتألقة" en="Reserve your radiant night" />
+  <s k="cta.title" ar="خططي لحفلك معنا" en="Plan your wedding with us" />
   <s k="cta.lead" ar="تواصلي معنا اليوم لمعرفة التواريخ المتاحة وتفاصيل الحجز." en="Contact us today for available dates and booking details." />
   <s k="cta.whatsapp" ar="راسلينا على واتساب" en="Message us on WhatsApp" />
   <s k="cta.call" ar="اتصلي بنا" en="Call us" />
@@ -176,4 +176,74 @@
   <s k="footer.reach" ar="تواصلي معنا" en="Get in touch" />
   <s k="footer.rights" ar="جميع الحقوق محفوظة." en="All rights reserved." />
   <s k="logo.sub" ar="للأفراح والمناسبات" en="Wedding Hall" />
+  <s k="intro.title2" ar="قاعة نسائية في الرياض، لليلةٍ تبقى في الذاكرة" en="A ladies' hall in Riyadh, for a night to remember" />
+  <s k="nav.about" ar="من نحن" en="About us" />
+  <s k="page.about" ar="من نحن" en="About us" />
+  <s k="meta.about" ar="قاعة الازدهار للأفراح والمناسبات في الرياض، إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده (الموسى القابضة)." en="Izdihar Wedding Hall in Riyadh is owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co. (Almousa Holding)." />
+  <s k="p1.eyebrow" ar="القاعة" en="The hall" />
+  <s k="p1.title" ar="سقف من الكريستال لـ 350 ضيفة" en="A crystal ceiling for 350 guests" />
+  <s k="p1.body" ar="قاعة نسائية واسعة بجلسات على الجانبين وشاشات عرض، يعلوها سقف من خيوط الكريستال المتدلية." en="A spacious ladies' ballroom with lounge seating on both sides and display screens, under cascading crystal strands." />
+  <s k="p2.eyebrow" ar="الكوشة" en="The kosha" />
+  <s k="p2.title" ar="كوشة وممشى لزفة العروس" en="A kosha stage and bridal walkway" />
+  <s k="p2.body" ar="مسرح للكوشة وممشى لامع تدخل منه العروس، مع جناح خاص تستعد فيه قبل الزفة." en="A kosha stage and a gleaming walkway for the bride's entrance, with a private suite to get ready beforehand." />
+  <s k="p3.eyebrow" ar="الضيافة" en="Hospitality" />
+  <s k="p3.title" ar="ضيافتنا، أو ضيافة من اختيارك" en="Our catering, or your own" />
+  <s k="p3.body" ar="فريق ضيافة داخلي معتمد حلال، ولكِ الحرية في إحضار مزود الضيافة الذي تفضلينه." en="An in-house, halal-certified hospitality team, and you are free to bring the caterer you prefer." />
+  <s k="more" ar="اقرئي المزيد" en="Learn more" />
+  <s k="promise.eyebrow" ar="وعدنا لكِ" en="Our promise" />
+  <s k="promise.text" ar="أن تعيشي ليلتك مطمئنة، ونهتم نحن بالتفاصيل: من جناح العروس حتى وداع آخر ضيفة." en="That you spend your night at ease while we look after the details, from the bridal suite to the last guest's farewell." />
+  <s k="hall.eyebrow" ar="قاعتنا" en="Our hall" />
+  <s k="strip.title" ar="لمحات من ليالي الازدهار" en="Moments at Izdihar" />
+  <s k="svc.title" ar="كل ما تحتاجينه تحت سقف واحد" en="Everything under one roof" />
+  <s k="svc.lead" ar="خدمات القاعة كما هي مدرجة رسمياً، لتخططي بثقة." en="The hall's services exactly as officially listed, so you can plan with confidence." />
+  <s k="cta.enquire" ar="استفسري الآن" en="Enquire today" />
+  <s k="cta.callme" ar="اتصلي بنا" en="Call us" />
+  <s k="owner.eyebrow" ar="من نحن" en="Who we are" />
+  <s k="owner.teaser" ar="قاعة الازدهار إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده (الموسى القابضة)، الشركة السعودية العاملة في العقار والضيافة والمقاولات وتقنية المعلومات والاستثمار منذ عام 1970." en="Izdihar is owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co. (Almousa Holding), the Riyadh company working in real estate, hospitality, construction, IT and investment since 1970." />
+  <s k="owner.more" ar="تعرّفي علينا" en="Our story" />
+  <s k="faq.title" ar="الأسئلة الشائعة" en="Frequently asked questions" />
+  <s k="faq.1.q" ar="كم عدد الضيوف الذي تتسع له القاعة؟" en="How many guests does the hall hold?" />
+  <s k="faq.1.a" ar="تتسع القاعة النسائية لـ 350 ضيفة." en="The ladies' hall holds up to 350 guests." />
+  <s k="faq.2.q" ar="كم تبدأ الأسعار؟" en="What does it cost?" />
+  <s k="faq.2.a" ar="تبدأ الأسعار من 350 ريالاً للضيف. يعتمد السعر النهائي على التاريخ وعدد الضيوف والخدمات المختارة، لذا تواصلي معنا لعرض سعر مفصل." en="Prices start from SAR 350 per guest. The final price depends on the date, guest count and services chosen, so contact us for a detailed quote." />
+  <s k="faq.3.q" ar="كيف أثبّت حجزي؟" en="How do I confirm my date?" />
+  <s k="faq.3.a" ar="يُثبَّت التاريخ بدفع عربون 25٪ من قيمة الحجز." en="Your date is secured with a 25% deposit." />
+  <s k="faq.4.q" ar="هل يمكنني إحضار ضيافة من الخارج؟" en="Can I bring my own caterer?" />
+  <s k="faq.4.a" ar="نعم. لدينا فريق ضيافة داخلي معتمد حلال، ويُسمح أيضاً بالتموين الخارجي." en="Yes. We have an in-house, halal-certified team, and external catering is also welcome." />
+  <s k="faq.5.q" ar="هل يوجد جناح للعروس؟" en="Is there a bridal suite?" />
+  <s k="faq.5.a" ar="نعم، جناح خاص للعروس للاستعداد والراحة قبل الزفة." en="Yes, a private suite for the bride to prepare and rest before her entrance." />
+  <s k="faq.6.q" ar="ماذا عن المواقف ووصول الضيوف؟" en="What about parking and arrival?" />
+  <s k="faq.6.a" ar="تتوفر مواقف خاصة وخدمة صف السيارات وخدمة كونسيرج، إضافة إلى مصلى للضيوف." en="Private parking, valet parking and a concierge team are available, along with a prayer room for guests." />
+  <s k="faq.7.q" ar="هل تتوفر إقامة للضيوف القادمين من خارج الرياض؟" en="Can guests from outside Riyadh stay nearby?" />
+  <s k="faq.7.a" ar="نعم، تتوفر غرف فندقية للضيوف، مع مطعم ومركز لياقة وخدمة نقل من وإلى المطار." en="Yes. Hotel rooms are available for guests, with an on-site restaurant, a fitness center and airport transfers." />
+  <s k="faq.8.q" ar="كيف أحجز زيارة للقاعة؟" en="How do I book a visit?" />
+  <s k="faq.8.a" ar="راسلينا على واتساب أو اتصلي بنا هاتفياً، أو أرسلي نموذج الحجز وسيتواصل معك فريق الحجوزات." en="Message us on WhatsApp, call +966 56 229 1852, or send the booking form and our team will contact you." />
+  <s k="about.title" ar="من نحن" en="About us" />
+  <s k="about.lead" ar="قاعة الازدهار للأفراح والمناسبات قاعة نسائية في الرياض، وهي إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده." en="Izdihar Wedding Hall is a ladies' wedding hall in Riyadh, owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co." />
+  <s k="about.lead2" ar="صُممت القاعة لليلة واحدة تهمّ العروس وعائلتها أكثر من أي ليلة أخرى، ولهذا نهتم بالاستقبال والضيافة وراحة كل ضيفة بالقدر نفسه الذي نهتم به بجمال المكان." en="The hall is made for the one night that matters most to a bride and her family, so we care about the welcome, the hospitality and every guest's comfort as much as we care about how the room looks." />
+  <s k="about.owner.eyebrow" ar="المالك" en="The owner" />
+  <s k="about.owner.name" ar="شركة عبدالرحمن بن عبدالله الموسى وأولاده" en="Abdulrahman bin Abdullah Almousa &amp; Sons Co." />
+  <s k="about.owner.alias" ar="الموسى القابضة" en="Almousa Holding" />
+  <s k="about.owner.body" ar="شركة سعودية خاصة تأسست عام 1970، ومقرها حي المروج في الرياض. تعمل الشركة في العقار والضيافة والمقاولات وتقنية المعلومات والاستثمار، وتشمل أعمالها التطوير والاستحواذ والإدارة والتمويل والتسويق والمبيعات." en="A privately held Saudi company founded in 1970 and headquartered in Al Morooj, Riyadh. It works across real estate, hospitality, construction, IT and investment, covering development, acquisitions, management, finance, marketing and sales." />
+  <s k="about.motto.eyebrow" ar="شعار الشركة" en="The company motto" />
+  <s k="about.motto" ar="التنمية والازدهار" en="Development &amp; Prosperity" />
+  <s k="about.motto.note" ar="و«الازدهار» هو اسم قاعتنا." en="And Izdihar is the Arabic word for prosperity." />
+  <s k="about.fact.year" ar="سنة تأسيس الشركة" en="Year the company was founded" />
+  <s k="about.fact.hq" ar="المقر الرئيسي" en="Headquarters" />
+  <s k="about.fact.hq.v" ar="الرياض" en="Riyadh" />
+  <s k="about.fact.hq.d" ar="حي المروج، طريق الدائري الشمالي" en="Al Morooj, Northern Ring Road" />
+  <s k="about.fact.sectors" ar="قطاعات أعمال" en="Business sectors" />
+  <s k="about.sectors.title" ar="مجالات عمل الشركة" en="Where the company works" />
+  <s k="sector.realestate" ar="العقار" en="Real estate" />
+  <s k="sector.hospitality" ar="الضيافة" en="Hospitality" />
+  <s k="sector.construction" ar="المقاولات" en="Construction" />
+  <s k="sector.it" ar="تقنية المعلومات" en="Information technology" />
+  <s k="sector.investment" ar="الاستثمار" en="Investment" />
+  <s k="about.vision.eyebrow" ar="رؤيتنا" en="Our vision" />
+  <s k="about.vision" ar="أن تكون الازدهار القاعة التي تختارها العروس في الرياض حين تبحث عن الأناقة والطمأنينة معاً." en="For Izdihar to be the hall a Riyadh bride chooses when she wants elegance and peace of mind together." />
+  <s k="about.hall.title" ar="القاعة اليوم" en="The hall today" />
+  <s k="about.source" ar="معلومات الشركة من صفحة الموسى القابضة الرسمية على لينكدإن." en="Company details from Almousa Holding's official LinkedIn page." />
+  <s k="footer.connect" ar="تواصلي معنا" en="Connect with us" />
+  <s k="footer.cta" ar="هل حددتِ موعد الفرح؟" en="Have you set the date?" />
+  <s k="footer.owner" ar="إحدى ممتلكات شركة عبدالرحمن بن عبدالله الموسى وأولاده" en="Owned by Abdulrahman bin Abdullah Almousa &amp; Sons Co." />
 </strings>

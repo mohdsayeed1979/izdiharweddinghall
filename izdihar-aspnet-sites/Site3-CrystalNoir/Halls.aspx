@@ -1,44 +1,29 @@
 ﻿<%@ Page Language="VB" MasterPageFile="~/Site.master" AutoEventWireup="false" CodeFile="Halls.aspx.vb" Inherits="HallsPage" %>
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
 
-    <header class="page-top">
-        <div class="container">
-            <p class="label"><%: T("halls.eyebrow") %></p>
-            <h1 class="page-top__title"><%: T("halls.title") %></h1>
-            <p class="muted page-top__lead"><%: T("halls.lead") %></p>
+    <section class="hero hero--page">
+        <img class="hero__img" src="<%: GalleryAt(0).Url %>" alt="<%: GalleryAt(0).Alt %>" fetchpriority="high" />
+        <div class="hero__copy">
+            <p class="hero__eyebrow"><%: T("halls.eyebrow") %></p>
+            <h1 class="hero__title"><%: T("nav.halls") %></h1>
         </div>
-    </header>
+    </section>
 
-    <%-- One panel per hall in App_Data/halls.xml; photos from Content/halls/<id>/ --%>
+    <section class="sec">
+        <div class="wrap wrap--narrow center reveal">
+            <p class="intro-text"><%: T("halls.title") %></p>
+            <span class="rule"></span>
+            <p class="intro-small"><%: T("halls.lead") %></p>
+        </div>
+    </section>
+
+    <%-- One block per hall in App_Data/halls.xml; photos from Content/halls/<id>/ --%>
     <asp:Repeater runat="server" ItemType="HallItem" DataSource="<%# Halls() %>">
         <ItemTemplate>
-            <section class="hall-panel" id="<%#: Item.Id %>" data-hall>
-                <figure class="hall-panel__stage">
-                    <img src="<%#: Item.Cover.Url %>" alt="<%#: Item.Cover.Alt %>" data-hall-main />
-                    <span class="hall-panel__index"><%# (Container.ItemIndex + 1).ToString("00") %></span>
-                </figure>
-                <div class="container hall-panel__body">
-                    <div class="hall-panel__info glass reveal">
-                        <p class="label"><%#: Item.Section %></p>
-                        <h2 class="h2"><%#: Item.Name %></h2>
-                        <p class="hall-panel__tagline"><%#: Item.Tagline %></p>
-                        <p class="muted"><%#: Item.Description %></p>
-                        <div class="metrics">
-                            <div><span><%#: Num(Item.Capacity) %></span><small><%: T("hall.capacity") %></small></div>
-                            <div><span><%: Num(Venue.StartingPrice) %></span><small><%: T("facts.price.short") %></small></div>
-                            <div><span><%: Venue.DepositPercent %>%</span><small><%: T("pricing.deposit") %></small></div>
-                        </div>
-                        <ul class="tick-list">
-                            <asp:Repeater runat="server" ItemType="System.String" DataSource="<%# Item.Highlights %>">
-                                <ItemTemplate><li><%#: Item %></li></ItemTemplate>
-                            </asp:Repeater>
-                        </ul>
-                        <div class="btn-row">
-                            <a class="btn btn--ice" href="Contact.aspx?hall=<%#: Item.Id %>"><%: T("hall.cta") %></a>
-                            <a class="btn btn--glass" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%= Icon("whatsapp") %> <%: T("contact.whatsapp") %></a>
-                        </div>
-                    </div>
-                    <div class="hall-panel__thumbs reveal" role="group" aria-label="<%: T("hall.photos") %>">
+            <section class="sec hall-block" id="<%#: Item.Id %>" data-hall>
+                <div class="wrap">
+                    <figure class="hall-main reveal"><img src="<%#: Item.Cover.Url %>" alt="<%#: Item.Cover.Alt %>" data-hall-main /></figure>
+                    <div class="thumbs" role="group" aria-label="<%: T("hall.photos") %>">
                         <asp:Repeater runat="server" ItemType="ImageItem" DataSource="<%# Item.Images %>">
                             <ItemTemplate>
                                 <button type="button" class="thumb" data-hall-thumb data-src="<%#: Item.Url %>" data-alt="<%#: Item.Alt %>" aria-pressed="<%# If(Container.ItemIndex = 0, "true", "false") %>">
@@ -47,29 +32,75 @@
                             </ItemTemplate>
                         </asp:Repeater>
                     </div>
+
+                    <div class="hall-info">
+                        <div class="reveal">
+                            <p class="eyebrow"><%#: Item.Section %></p>
+                            <h2 class="display display--left"><%#: Item.Name %></h2>
+                            <p class="hall-tagline"><%#: Item.Tagline %></p>
+                            <span class="rule rule--start"></span>
+                            <p class="lead"><%#: Item.Description %></p>
+                        </div>
+                        <div class="reveal">
+                            <dl class="facts">
+                                <div><dt><%: T("hall.capacity.label") %></dt><dd><%#: Num(Item.Capacity) %> <small><%: T("hall.capacity") %></small></dd></div>
+                                <div><dt><%: T("facts.from") %></dt><dd><%: Num(Venue.StartingPrice) %> <small><%: T("facts.price.short") %></small></dd></div>
+                                <div><dt><%: T("pricing.deposit") %></dt><dd><%: Venue.DepositPercent %>%</dd></div>
+                            </dl>
+                            <ul class="tick">
+                                <asp:Repeater runat="server" ItemType="System.String" DataSource="<%# Item.Highlights %>">
+                                    <ItemTemplate><li><%#: Item %></li></ItemTemplate>
+                                </asp:Repeater>
+                            </ul>
+                            <div class="btns">
+                                <a class="btn btn--gold" href="Contact.aspx?hall=<%#: Item.Id %>"><%: T("hall.cta") %></a>
+                                <a class="btn btn--line" href="<%: WhatsAppUrl() %>" target="_blank" rel="noopener"><%= Icon("whatsapp") %> <%: T("contact.whatsapp") %></a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </section>
         </ItemTemplate>
     </asp:Repeater>
 
-    <section class="section">
-        <div class="container">
-            <header class="head-row reveal">
-                <div>
-                    <p class="label"><%: T("group.celebration") %></p>
-                    <h2 class="h2"><%: T("features.title") %></h2>
-                </div>
+    <section class="band">
+        <img class="band__img" src="<%: GalleryAt(6).Url %>" alt="" loading="lazy" />
+        <div class="wrap wrap--narrow band__copy reveal">
+            <p class="eyebrow eyebrow--light"><%: T("promise.eyebrow") %></p>
+            <p class="band__text"><%: T("promise.text") %></p>
+        </div>
+    </section>
+
+    <section class="sec sec--tint">
+        <div class="wrap">
+            <header class="center reveal">
+                <h2 class="display"><%: T("svc.title") %></h2>
+                <span class="rule"></span>
             </header>
-            <div class="card-grid">
-                <asp:Repeater runat="server" ItemType="FeatureItem" DataSource='<%# FeaturesIn("celebration") %>'>
+            <div class="svc">
+                <asp:Repeater runat="server" ItemType="System.String" DataSource='<%# New String() {"celebration", "comfort", "stay"} %>'>
                     <ItemTemplate>
-                        <div class="glass-card reveal">
-                            <span class="glass-card__icon"><%# Icon(Item.Key) %></span>
-                            <h3><%#: Item.Text %></h3>
-                            <p><%#: Item.Detail %></p>
+                        <div class="svc__col reveal">
+                            <p class="eyebrow"><%#: T("group." & Item) %></p>
+                            <ul>
+                                <asp:Repeater runat="server" ItemType="FeatureItem" DataSource="<%# FeaturesIn(Item) %>">
+                                    <ItemTemplate><li><strong><%#: Item.Text %></strong><span><%#: Item.Detail %></span></li></ItemTemplate>
+                                </asp:Repeater>
+                            </ul>
                         </div>
                     </ItemTemplate>
                 </asp:Repeater>
+            </div>
+        </div>
+    </section>
+
+    <section class="band band--cta">
+        <img class="band__img" src="<%: GalleryAt(4).Url %>" alt="" loading="lazy" />
+        <div class="wrap band__copy reveal">
+            <h2 class="band__title"><%: T("cta.title") %></h2>
+            <div class="btns btns--center">
+                <a class="btn btn--gold" href="Contact.aspx"><%: T("cta.enquire") %></a>
+                <a class="btn btn--navy" href="<%: TelUrl() %>"><%: T("cta.callme") %></a>
             </div>
         </div>
     </section>

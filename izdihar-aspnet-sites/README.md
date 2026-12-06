@@ -7,9 +7,13 @@ They share the same content and features but each has its own look, colours, fon
 |--------|--------|------|
 | `Site1-NajdiNight` | **Najdi Night** | Deep emerald night, mudbrick tan and sand. Najdi arches, triangle friezes, cinematic hero. |
 | `Site2-TaifRose` | **Taif Rose** | Light blush paper, plum and deep rose. Editorial magazine layout, rotating seal, collages. |
-| `Site3-CrystalNoir` | **Crystal Noir** | Onyx black, platinum and ice blue. Glass panels, sparkles, full-screen menu, bento grid. |
+| `Site3-CrystalNoir` | **Royal Cream** (redesigned) | Cream, deep navy and gold in the style of leylaty.com.sa. Thin serif headings, full-width photo bands, FAQ, About Us page. |
 
 Each site has the same pages: Home (`Default.aspx`), Halls, Gallery, Services and Book & Contact.
+Site 3 also has an About Us page (`About.aspx`) about the owner, Abdulrahman bin Abdullah Almousa & Sons Co.
+(Almousa Holding). Its facts come from the company's LinkedIn page and can be edited in `App_Data\strings.xml` (keys `about.*`).
+Site 3's photos are the same hall photos upscaled to 2560px; replace them with real high-resolution photos when available
+(same file names).
 Arabic is the default language (right-to-left); the `EN` / `ع` button switches language and remembers it.
 
 Research, palettes and sources: see [RESEARCH-AND-DIRECTIONS.md](RESEARCH-AND-DIRECTIONS.md).
