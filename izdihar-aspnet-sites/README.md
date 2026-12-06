@@ -15,7 +15,7 @@ Site 3 also has an About Us page (`About.aspx`) about the owner, Abdulrahman bin
 Site 3's photos are the same hall photos upscaled to 2560px; replace them with real high-resolution photos when available
 (same file names).
 Site 3 also has **Dining** (`Dining.aspx`) and **Events** (`Events.aspx`) pages, opened from the home cards, the top buttons and the menu.
-The home page plays a full-screen background video, `Contentideo\izdihar-hero.webm` (about 9 MB, VP9). It was made from the real hall
+The home page plays a full-screen background video, `Content\video\izdihar-hero.webm` (about 9 MB, VP9). It was made from the real hall
 photos; replace it with your own film (same file name, WebM) when you have one. The hall photo stays as the poster if a browser cannot play it.
 The food and occasion pictures in `Content\stock\` are free-licence stock photos (CC0 / CC BY / CC BY-SA), marked on the pages as
 illustrative. Their sources and licences are listed in `Content\stock\CREDITS.txt`; keep that file while they are used, and replace any
